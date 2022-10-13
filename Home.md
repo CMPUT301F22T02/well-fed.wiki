@@ -16,6 +16,8 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
 | singh15  | Manpreet-Singh001  |
 
 # Meetings
+* [Meeting 1](https://github.com/CMPUT301F22T02/well-fed/wiki/Meeting-Minutes-1:-October-6,-2022)
+* [Meeting 2](https://github.com/CMPUT301F22T02/well-fed/wiki/Meeting-Minutes-2:-October-13,-2022)
 
 # Project Milestones
 * Part 1:
