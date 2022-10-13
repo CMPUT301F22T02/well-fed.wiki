@@ -1,11 +1,11 @@
 # Meeting Minutes 2 - October 13, 2022
 ## Attendance
-- [ ] Akshat
-- [ ] Madison
-- [ ] Manpreet
-- [ ] Steven
-- [ ] Tommy
-- [ ] Weiguo
+- [x] Akshat
+- [x] Madison
+- [x] Manpreet
+- [x] Steven
+- [x] Tommy
+- [x] Weiguo
 
 ## Takeaways
 -
