@@ -8,7 +8,7 @@
 - [x] Weiguo
 
 ## Takeaways
--
+- Use Javadocs to document our code - creates a HTML version of our documentation
 
 ## Prepared Questions
 ### Issue: [#1](../../issues/1)
