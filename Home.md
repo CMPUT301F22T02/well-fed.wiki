@@ -19,7 +19,7 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
 
 # Project Milestones
 * Part 1:
-     * [team.txt (on our old repository)](https://github.com/CMPUT301F22T02/0xFFFFFF/blob/main/doc/team.txt)
+     * [team.txt (in our old repository)](https://github.com/CMPUT301F22T02/0xFFFFFF/blob/main/doc/team.txt)
 * Part 2:
      * [Product Backlog - lists all user stories](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-Product-Backlog)
      * [Kanban board - tracks user stories in progress](https://github.com/orgs/CMPUT301F22T02/projects/2)
