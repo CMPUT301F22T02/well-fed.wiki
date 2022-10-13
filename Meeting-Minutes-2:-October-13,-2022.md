@@ -20,3 +20,5 @@
 - Are the recipe instruction steps going to be entered as part of the comments?
 ### Other
 - We have changed our project repository from [0xFFFFFF](https://github.com/CMPUT301F22T02/0xFFFFFF) to this repo [well-fed](https://github.com/CMPUT301F22T02/well-fed), is this okay with you? Project Part 1 is still in the old repository.
+     - Reasoning: We wanted a clean slate, and also to rename our project
+- Docs: Should a storyboard have labelled arrows, or is a Figma screenshot with demo acceptable?
