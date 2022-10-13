@@ -2,14 +2,13 @@
 
 Members attending:
 
-| Name  | Attendance |
-| ------------- | ------------- |
-| Steven | ✅ |
-| Akshat  | ✅ |
-| Weiguo | ✅ |
-| Madison  | ❌ (sick)|
-| Tommy | ✅ |
-| Manpreet  | ✅ |
+## Attendance
+- [x] Akshat
+- [ ] Madison (sick)
+- [x] Manpreet
+- [x] Steven
+- [x] Tommy
+- [x] Weiguo
 
 ## Takeaways
 * Document your meeting minutes, along with questions asked and solved
