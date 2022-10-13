@@ -19,7 +19,7 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
 
 # Project Milestones
 * Part 1:
-     * [Team](https://github.com/CMPUT301F22T02/0xFFFFFF/blob/main/doc/team.txt)
+     * [team.txt (on our old repository)](https://github.com/CMPUT301F22T02/0xFFFFFF/blob/main/doc/team.txt)
 * Part 2:
      * [Product Backlog - all user stories](https://github.com/CMPUT301F22T02/0xFFFFFF/wiki/Part-2:-Product-Backlog)
      * [Kanban board - tracks user stories in progress](https://github.com/orgs/CMPUT301F22T02/projects/2/views/1)
