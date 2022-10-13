@@ -9,6 +9,7 @@
 
 ## Takeaways
 - Use Javadocs to document our code - creates a HTML version of our documentation
+- Use JUnit Version 5 to create test cases for our code
 
 ## Prepared Questions
 ### Issue: [#1](../../issues/1)
