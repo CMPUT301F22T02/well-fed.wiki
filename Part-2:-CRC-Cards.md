@@ -118,7 +118,7 @@
 
 | Responsibilites                          | Collaborators    |
 | ---------------------------------------- | ---------------- |
-| Keeps Title of the recipe.               | RecipeController |
+| Keeps Title of the recipe.               |                  |
 | Keeps Preparation time of the recipe.    |                  |
 | Keeps number of servings.                |                  |
 | Keeps Category of the recipe.            |                  |
