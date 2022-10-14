@@ -82,13 +82,14 @@
 | Get the sorted data from the firebase.             |                  |
 
 ### Recipe
-| Responsibilites                                    | Collaborators    |
-|----------------------------------------------------|------------------|
-| Connects to the firebase database                  | Recipe           |
-| Adds a recipe to the firebase database.            | RecipeController |
-| Edit/Delete the recipe in the firebase collection. |                  |
-| Get recipe data from the firebase.                 |                  |
-| Get the sorted data from the firebase.             |                  |
+| Responsibilites                          | Collaborators    |
+|------------------------------------------|------------------|
+| Keeps Title of the recipe.               | RecipeController |
+| Keeps Preparation time of the recipe.    |                  |
+| Keeps number of servings.                |                  |
+| Keeps Category of the recipe.            |                  |
+| Keeps Photograph of the recipe.          |                  |
+| Keeps list of ingredients in the recipe. |                  |
 
 # Meal Plan
 ### MealActivity
