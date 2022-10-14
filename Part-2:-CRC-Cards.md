@@ -80,11 +80,11 @@
 | Receives user input for starting a RecipeActivity                                 |                  |
 
 ### RecipeActivity
-
-| Responsibilities                                   | Collaborators    |
-| -------------------------------------------------- | ---------------- |
-| Display recipe and its details                     | Recipe           |
-| Display a fragment/view for editing recipe details | RecipeController |
+| Responsibilites                                | Collaborators    |
+|------------------------------------------------|------------------|
+| Display recipe and it's details.               | Recipe           |
+| Display a fragment for editing recipe details. | RecipeController |
+| Validate user input for editing recipe.        |                  |
 
 ### RecipeController
 
