@@ -1,6 +1,6 @@
 # Ingredient
 
-### IngredientActivity
+### IngredientEditActivity
 
 | Responsibilities                                                                                  | Collaborators               |
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
