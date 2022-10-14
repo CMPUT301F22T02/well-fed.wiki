@@ -10,9 +10,9 @@
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |   |   |   |
 
 # Recipe
-<span style="color:blue">RecipeActivity</span>
-| Responsibilites                                    | Collaborators    |
+| RecipeActivity                                     |                  |
 |----------------------------------------------------|------------------|
+| Responsibilites                                    | Collaborators    |
 | Display recipe and its details                     | Recipe           |
 | Display a fragment/view for editing recipe details | RecipeController |
 # Meal Plan
