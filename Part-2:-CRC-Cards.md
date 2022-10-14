@@ -149,18 +149,6 @@
 | Keeps the meal category (breakfast/lunch/dinner) that a meal is for                               |                             |
 # ShoppingCart
 
-### ShoppingCart
-
-| Responsibilities                                                                                   | Collaborators             |
-| -------------------------------------------------------------------------------------------------- | ------------------------- |
-| Stores a list of ingredients user wants to buy                                                     | Ingredient                |
-| Stores a list of ingredients user has to buy based on ingredient storage and meal plan (automated) | IngredientStorageActivity |
-| Sorts the values in IngredientList                                                                 | MealPlan                  |
-| Sorts ingredient in list by description or category                                                | ShoppingCartController    |
-| Notes whether an ingredient in the list has been picked up                                         |                           |
-| Updates, adds or deletes ingredients                                                               |                           |
-| Filters list based on category                                                                     |                           |
-
 ### ShoppingCartActivity
 
 | Responsibilities                                            | Collaborators          |
@@ -175,10 +163,11 @@
 
 | Responsibilities                                                          | Collaborators  |
 | ------------------------------------------------------------------------- | -------------- |
+| Validates user input                                                      | ShoppingCart   |
 | Tells ShoppingCartDB to add an Ingredient Object based on ShoppingCart    | ShoppingCartDB |
-| Tells ShoppingCartDB to update an Ingredient Object based on ShoppingCart | ShoppingCart   |
+| Tells ShoppingCartDB to update an Ingredient Object based on ShoppingCart |                |
 | Tells ShoppingCartDB to delete an Ingredient Object based on ShoppingCart |                |
-| Remove a picked-up ingredient from both ShoppingCartDB and ShoppingCart   |                |
+| Removes a picked-up ingredient from both ShoppingCartDB and ShoppingCart  |                |
 
 ### ShoppingCartDB
 
@@ -188,3 +177,14 @@
 | Stores Ingredient objects in Firebase Firestore database  |               |
 | Updates Ingredient objects in Firebase Firestore database |               |
 | Deletes Ingredient objects in Firebase Firestore database |               |
+
+### ShoppingCart
+
+| Responsibilities                                                                                   | Collaborators             |
+| -------------------------------------------------------------------------------------------------- | ------------------------- |
+| Keeps a list of ingredients user wants to buy                                                      | Ingredient                |
+| Keeps a list of ingredients user has to buy based on ingredient storage and meal plan (automated)  | IngredientStorageActivity |
+| Sorts ingredient in list by description or category                                                | ShoppingCartController    |
+| Notes whether an ingredient in the list has been picked up                                         | MealPlan                  |
+| Updates, adds or deletes ingredients                                                               |                           |
+| Filters list based on category                                                                     |                           |
