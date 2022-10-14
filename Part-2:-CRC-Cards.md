@@ -36,13 +36,13 @@
 
 ### IngredientDB
 
-| Responsibilities                                                                                                                             | Collaborators               |
-| -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| Connects with the firebase database                                                                                                          | Ingredient                  |
-| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the firebase database | IngredientStorageController |
-| Update the values of an ingredient in the firebase database                                                                                  |                             |
-| Read the values of an ingredient in the firebase database                                                                                    |                             |
-| Delete an ingredient in the firebase database                                                                                                |                             |
+| Responsibilities                                                                                                                                       | Collaborators               |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
+| Connects with the Firebase Firestore database                                                                                                          | Ingredient                  |
+| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | IngredientStorageController |
+| Update the values of an ingredient in the Firebase Firestore database                                                                                  |                             |
+| Read the values of an ingredient in the Firebase Firestore database                                                                                    |                             |
+| Delete an ingredient in the Firebase Firestore database                                                                                                |                             |
 
 ### Ingredient
 
@@ -79,13 +79,13 @@
 
 ### RecipeDB
 
-| Responsibilities                                   | Collaborators    |
-| -------------------------------------------------- | ---------------- |
-| Connects to the firebase database                  | Recipe           |
-| Adds a recipe to the firebase database.            | RecipeController |
-| Edit/Delete the recipe in the firebase collection. |                  |
-| Get recipe data from the firebase.                 |                  |
-| Get the sorted data from the firebase.             |                  |
+| Responsibilities                                           | Collaborators    |
+| ---------------------------------------------------------- | ---------------- |
+| Connects to the Firebase Firestore database                | Recipe           |
+| Adds a recipe to the Firebase Firestore database.          | RecipeController |
+| Edit/Delete the recipe in the Firebase Firestore database. |                  |
+| Get recipe data from the Firebase Firestore database.      |                  |
+| Get the sorted data from the Firebase Firestore database.  |                  |
 
 ### Recipe
 
@@ -142,12 +142,12 @@
 
 ### MealDB
 
-| Responsibilities                           | Collaborators |
-| ------------------------------------------ | ------------- | --- | -------------------------------------------------------- | --- |
-| Connects with the Firebase database        |               |
-| Stores a new Meal in the Firebase database |               |     | Executes queries on Firebase database and returns result |     |
-| Updates Meals stored in Firebase database  |               |
-| Deletes a Meal from the Firebase database  |               |
+| Responsibilities                                     | Collaborators |
+| ---------------------------------------------------- | ------------- | --- | ------------------------------------------------------------------ | --- |
+| Connects with the Firebase Firestore database        |               |
+| Stores a new Meal in the Firebase Firestore database |               |     | Executes queries on Firebase Firestore database and returns result |     |
+| Updates Meals stored in Firebase Firestore database  |               |
+| Deletes a Meal from the Firebase Firestore database  |               |
 
 ### Meal
 
@@ -193,9 +193,9 @@
 
 ### ShoppingCartDB
 
-| Responsibilities                                | Collaborators |
-| ----------------------------------------------- | ------------- |
-| Connects with the Firebase database             |               |
-| Stores Ingredient objects in Firebase database  |               |
-| Updates Ingredient objects in Firebase database |               |
-| Deletes Ingredient objects in Firebase database |               |
+| Responsibilities                                          | Collaborators |
+| --------------------------------------------------------- | ------------- |
+| Connects with the Firebase Firestore database             |               |
+| Stores Ingredient objects in Firebase Firestore database  |               |
+| Updates Ingredient objects in Firebase Firestore database |               |
+| Deletes Ingredient objects in Firebase Firestore database |               |
