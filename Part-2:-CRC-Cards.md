@@ -113,7 +113,6 @@
 | Adds a recipe to the Firebase Firestore database.          | RecipeController |
 | Edit/Delete the recipe in the Firebase Firestore database. |                  |
 | Get recipe data from the Firebase Firestore database.      |                  |
-| Get the sorted data from the Firebase Firestore database.  |                  |
 
 ### Recipe
 
