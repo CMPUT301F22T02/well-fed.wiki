@@ -83,7 +83,7 @@
 | Responsibilites                                | Collaborators    |
 |------------------------------------------------|------------------|
 | Display recipe and it's details.               | Recipe           |
-| Display a fragment for editing recipe details. | RecipeController |
+| Start an Activity for editing recipe details. | RecipeController |
 | Receives user input for editing recipe.        | RecipeEditActivity|
 
 ### RecipeEditActivity
