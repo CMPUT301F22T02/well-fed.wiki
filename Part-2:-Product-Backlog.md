@@ -33,7 +33,7 @@ We have assigned each user story a risk level from low-high, and story points on
 ![image](https://user-images.githubusercontent.com/84103219/195940910-50f9e36d-8668-48fd-9c31-1773d820759f.png)
 
 [US 01.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/2)
-![image](https://user-images.githubusercontent.com/84103219/195941012-585adccf-3b65-4bef-8455-77fad1e87dbb.png)
+![image](https://user-images.githubusercontent.com/84103219/195943173-1c73686f-e124-4994-a14e-01aeeae27781.png)
 
 [US 01.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/3)
 ![image](https://user-images.githubusercontent.com/84103219/195942051-b185ac5e-213b-4e15-9727-a53e500f931f.png)
