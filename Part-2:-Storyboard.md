@@ -8,6 +8,7 @@
 ![StoryboardIngredientFigma2](https://user-images.githubusercontent.com/18170455/195941522-1224ce09-4ed5-4993-932c-d25b3b892dad.png)
 
 ## Storyboard: Recipe
+![StoryboardRecipeFigma](https://user-images.githubusercontent.com/18170455/195947934-a568a2f2-3ab3-4002-be0e-62e6a1a9de84.png)
 
 ## Storyboard: Meal Plan
 ![MealPlannerFigma](https://user-images.githubusercontent.com/71156802/195945742-3a4b7cbd-de97-48b2-bc3f-e69c7e681470.png)
