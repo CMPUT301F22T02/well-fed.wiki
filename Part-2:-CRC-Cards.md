@@ -87,6 +87,14 @@
 | Validate user input for editing recipe.        |                  |
 | Validate user input for adding ingredient to recipe       |                  |
 
+### RecipeEditActivity
+| Responsibilites                                             | Collaborators    |
+|-------------------------------------------------------------|------------------|
+| Displays details of recipe in it's current state            | RecipeDB         |
+| Receives input for editing or deletion of details of recipe | RecipeController |
+| Validates any edits made to recipe details                  | Recipe           |
+| Receives user input for confirming the edits                |                  |
+
 ### RecipeController
 
 | Responsibilities                                                                                         | Collaborators  |
