@@ -1,5 +1,11 @@
 # Ingredient
 
+### IngredientActivity
+
+| Responsibilities                                                                                  | Collaborators               |
+| ------------------------------------------------------------------------------------------------- | --------------------------- |
+| Displays the values stored in Ingredients gotten from IngredientList (from IngredientStorageController) | IngredientStorageController |
+
 ### IngredientEditActivity
 
 | Responsibilities                                                                                  | Collaborators               |
