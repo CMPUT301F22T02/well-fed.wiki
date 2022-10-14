@@ -4,7 +4,8 @@
 ![StoryboardeNavigationFigma](https://user-images.githubusercontent.com/18170455/195939440-627fa91e-d0b2-4379-96b1-997a7433cc00.png)
 
 ## Storyboard: Ingredient
-![StoryboardIngredientFigma](https://user-images.githubusercontent.com/18170455/195937798-7eccdeed-02fe-49ca-9d0e-0db05484a2e7.png)
+![StoryboardIngredientFigma1](https://user-images.githubusercontent.com/18170455/195940343-f6b3e64b-23a5-4f10-a297-7e41fa5dfa7c.png)
+![StoryboardIngredientFigma2](https://user-images.githubusercontent.com/18170455/195940357-1eb87ea3-8b2c-4712-9428-9a49472de8bb.png)
 
 ## Storyboard: Recipe
 
