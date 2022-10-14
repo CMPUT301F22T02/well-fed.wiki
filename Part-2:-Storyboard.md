@@ -1,6 +1,7 @@
 # Part 2: Storyboard
 
 ## Storyboard: Bottom App Bar Navigation
+![StoryboardeNavigationFigma](https://user-images.githubusercontent.com/18170455/195939440-627fa91e-d0b2-4379-96b1-997a7433cc00.png)
 
 ## Storyboard: Ingredient
 ![StoryboardIngredientFigma](https://user-images.githubusercontent.com/18170455/195937798-7eccdeed-02fe-49ca-9d0e-0db05484a2e7.png)
