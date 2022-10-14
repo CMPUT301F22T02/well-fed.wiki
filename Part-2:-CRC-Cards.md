@@ -54,12 +54,7 @@
 | Gets a location of the Ingredient from IngredientDB                           |                             |
 | Gets the amount of the Ingredient from IngredientDB                           |                             |
 | Gets the ingredient category of the Ingredient from IngredientDB              |                             |
-| Keeps a brief description of the ingredient                                   |                             |
-| Keeps a best before date of the ingredient                                    |                             |
-| Keeps a location of the ingredient                                            |                             |
-| Keeps the amount of the ingredient                                            |                             |
-| Keeps the ingredient category of the ingredient                               |                             |
-|                                                                               |                             |
+
 
 # Recipe
 
