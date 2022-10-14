@@ -2,7 +2,7 @@
 
 ### IngredientActivity
 
-| Responsibilites                                                                                   | Collaborators               |
+| Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |
 | Allow editing or deletion of the values displayed                                                 |                             |
@@ -11,7 +11,7 @@
 
 ### IngredientStorageActivity
 
-| Responsibilites                                                                                               | Collaborators               |
+| Responsibilities                                                                                              | Collaborators               |
 |---------------------------------------------------------------------------------------------------------------|-----------------------------|
 | Display each ingredient's description, best before date, location, and ingredient category in IngredientList  | IngredientStorageController |
 | Allow the user to sort the IngredientList by description, best before date, location, and ingredient category | IngredientActivity          |
@@ -22,7 +22,7 @@
 
 ### IngredientStorageController
 
-| Responsibilites                                                                                  | Collaborators             |
+| Responsibilities                                                                                 | Collaborators             |
 |--------------------------------------------------------------------------------------------------|---------------------------|
 | Store a IngredientList which contains all up to date Ingredients containined in the IngredientDB | IngredientStorageActivity |
 | Tell IngredientDB to remove an ingredient                                                        | IngredientDB              |
@@ -36,7 +36,7 @@
 
 ### IngredientDB
 
-| Responsibilites                                                                                                                              | Collaborators               |
+| Responsibilities                                                                                                                             | Collaborators               |
 |----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
 | Connects with the firebase database                                                                                                          | Ingredient                  |
 | Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the firebase database | IngredientStorageController |
@@ -46,7 +46,7 @@
 
 ### Ingredient
 
-| Responsibilites                                                               | Collaborators               |
+| Responsibilities                                                              | Collaborators               |
 |-------------------------------------------------------------------------------|-----------------------------|
 | Gets a brief description of the Ingredient from IngredientDB                  | IngredientDB                |
 | Gets a best before date of the Ingredient from IngredientDB                   | IngredientStorageController |
@@ -62,18 +62,18 @@
 
 # Recipe
 ### RecipeActivity                                     
-| Responsibilites                                    | Collaborators    |
+| Responsibilities                                   | Collaborators    |
 |----------------------------------------------------|------------------|
 | Display recipe and its details                     | Recipe           |
 | Display a fragment/view for editing recipe details | RecipeController |
 ### RecipeController
-| Responsibilites                                                                                          | Collaborators  |
+| Responsibilities                                                                                         | Collaborators  |
 |----------------------------------------------------------------------------------------------------------|----------------|
 | Adds a recipe to the list of the recipes and updates RecipeDB and RecipeActivity to reflect the changes. | Recipe         |
 | Sort the list of recipes by title, preparation time, number of servings, or category.                    | RecipeDB       |
 | Add/Delete an ingredient to a recipe and update RecipeDB and RecipeActivity to reflect the changes.      | RecipeActivity |
 ### RecipeDB
-| Responsibilites                                    | Collaborators    |
+| Responsibilities                                   | Collaborators    |
 |----------------------------------------------------|------------------|
 | Connects to the firebase database                  | Recipe           |
 | Adds a recipe to the firebase database.            | RecipeController |
@@ -82,4 +82,56 @@
 | Get the sorted data from the firebase.             |                  |
 
 # Meal Plan
+### MealActivity
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Displays one Meal's information obtained from MealController                                      | MealController              |
+| Takes input from user that indicates editing/deletion of Meal values displayed                    | MealPlanActivity            |                             | Takes input from user that indicates adding recipes/ingredients to a Meal                         |                             |
+| Takes input from user that indicates editing/adding Meal type (breakfast/lunch/dinner)            |                             |
+| Takes input from user that indicates editing/adding planned dates and times for a displayed Meal  |                             |
+| Takes input from user that indicates editing serving size for the displayed Meal                  |                             |
+| Validates any input made by a user (eg. correct dates, correct names, etc.)                       |                             |
+| Allows user to navigate to MealPlanActivity when done viewing one Meal                            |                             |
+| Sends input for the user-adjusted fields to the MealController upon user confirmation             |                             |
+
+### MealPlanActivity
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Displays information about multiple Meals at once                                                 | MealController              |
+| Allows the user to go to the MealAddActivity                                                      | MealActivity                |                             | Takes input from user that indicates removing a Meal from the meal plan                           |                             |
+| Allows the user to select an already-existing Meal and then go to the detailed MealActivity       |                             |
+
+### MealAddActivity
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Takes input from a user that indicates a new Meal, with selected recipes and ingredients          | MealController              |
+| Takes input from a user that indicates serving size of the new Meal                               |                             |                             | Validates user input                                                                              |                             |
+| Upon user confirmation, sends new Meal information to MealController                              |                             |
+
+### MealController
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Gets any user-made confirmed changes from MealActivity                                            | MealDB                      |
+| Gets any user-made new Meals from MealAddActivity                                                 | MealActivity                |                             | Updates MealDB by adding a Meal                                                                   | MealPlanActivity            |
+| Updates MealDB by removing a Meal                                                                 | MealAddActivity             |
+| Updates MealDB by editing a Meal                                                                  |                             |
+| Provides MealPlanActivity with a List of all Meals (MealList), queried from MealDB                |                             |
+| Provides MealActivity with one Meal object to display, queried from MealDB                        |                             |
+
+### MealDB
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Connects with the Firebase database                                                               |                             |        
+| Stores a new Meal in the Firebase database                                                        |                             |                             | Executes queries on Firebase database and returns result                                          |                             |
+| Updates Meals stored in Firebase database                                                         |                             |
+| Deletes a Meal from the Firebase database                                                         |                             |
+
+### Meal
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Keeps a recipe list for the meal                                                                  |                             |        
+| Keeps an ingredient list for the meal                                                             |                             |                             | Keeps the date that a meal is planned to be prepared on                                           |                             |
+| Keeps the date that a meal is planned to be eaten on                                              |                             |
+| Keeps the meal category (breakfast/lunch/dinner) that a meal is for                               |                             |
+
 # ShoppingCart
