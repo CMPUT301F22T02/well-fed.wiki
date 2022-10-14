@@ -36,57 +36,77 @@ We have assigned each user story a risk level from low-high, and story points on
 ![image](https://user-images.githubusercontent.com/84103219/195941012-585adccf-3b65-4bef-8455-77fad1e87dbb.png)
 
 [US 01.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/3)
+![image](https://user-images.githubusercontent.com/84103219/195942051-b185ac5e-213b-4e15-9727-a53e500f931f.png)
 
 
 [US 01.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/4)
+![image](https://user-images.githubusercontent.com/84103219/195942101-0e3a817b-46f3-41c9-8b2a-e3756131c3d2.png)
 
 
 [US 01.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/5)
+![image](https://user-images.githubusercontent.com/84103219/195942157-d573fe30-94b2-4256-99b6-03938a79940f.png)
 
 
 [US 01.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/6)
+![image](https://user-images.githubusercontent.com/84103219/195942210-69acc948-4bfe-4fdb-954d-b40b261f0280.png)
 
 
 [US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7)
+![image](https://user-images.githubusercontent.com/84103219/195942255-592c8db6-02ac-490d-a1b2-2e687d806260.png)
 
 
 [US 02.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/8)
+![image](https://user-images.githubusercontent.com/84103219/195942355-793d28b6-aa99-4627-b917-4f6fd2b2f512.png)
 
 
 [US 02.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/9)
+![image](https://user-images.githubusercontent.com/84103219/195942387-c196c06b-b92e-412f-9651-6a477950a5e2.png)
 
 
-[US 02.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/10
+[US 02.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/10)
+![image](https://user-images.githubusercontent.com/84103219/195942438-ae3af73b-363b-4bfc-b67f-e15dfa931e32.png)
 
 
 [US 02.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/11)
+![image](https://user-images.githubusercontent.com/84103219/195942484-f380b18f-90b4-4a23-b1eb-2379e313a622.png)
 
 
 [US 02.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/12)
+![image](https://user-images.githubusercontent.com/84103219/195942532-99037de0-d664-4d0b-a128-e8f61fa927d5.png)
 
 
 [US 02.07.01](https://github.com/CMPUT301F22T02/well-fed/issues/13)
+![image](https://user-images.githubusercontent.com/84103219/195942579-f04cbfe9-746f-48ec-a193-0c1448f86224.png)
 
 
 [US 02.08.01](https://github.com/CMPUT301F22T02/well-fed/issues/14)
+![image](https://user-images.githubusercontent.com/84103219/195942631-85212894-5dd9-4e7f-996c-0c39afbe768f.png)
 
 
 [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)
+![image](https://user-images.githubusercontent.com/84103219/195942730-8c30eb1f-f621-4b34-bc1b-5d8845a2dbc2.png)
 
 
 [US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16)
+![image](https://user-images.githubusercontent.com/84103219/195942758-daedfb11-b3a5-49df-8732-03306212673c.png)
 
 
 [US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)
+![image](https://user-images.githubusercontent.com/84103219/195942851-c3fd9ef6-f105-4332-a0d4-dd7cef075124.png)
 
 
 [US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18)
+![image](https://user-images.githubusercontent.com/84103219/195942892-3c3c348b-40f4-4e4f-abd1-d37ccb21e57e.png)
 
 
 [US 04.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/19)
+![image](https://user-images.githubusercontent.com/84103219/195942929-8e042471-b5fd-4fb0-94a9-0aa51fca90d0.png)
 
 
 [US 04.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/20)
+![image](https://user-images.githubusercontent.com/84103219/195942963-d7c512f5-29d6-41b0-a3bc-238383afb306.png)
 
 
 [US 04.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/21)
+![image](https://user-images.githubusercontent.com/84103219/195943001-1916765d-7932-4780-a330-1b8621c95cd4.png)
+
