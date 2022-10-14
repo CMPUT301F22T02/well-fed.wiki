@@ -72,7 +72,14 @@
 | Adds a recipe to the list of the recipes and updates RecipeDB and RecipeActivity to reflect the changes. | Recipe         |
 | Sort the list of recipes by title, preparation time, number of servings, or category.                    | RecipeDB       |
 | Add/Delete an ingredient to a recipe and update RecipeDB and RecipeActivity to reflect the changes.      | RecipeActivity |
-
+### RecipeDB
+| Responsibilites                                    | Collaborators    |
+|----------------------------------------------------|------------------|
+| Connects to the firebase database                  | Recipe           |
+| Adds a recipe to the firebase database.            | RecipeController |
+| Edit/Delete the recipe in the firebase collection. |                  |
+| Get recipe data from the firebase.                 |                  |
+| Get the sorted data from the firebase.             |                  |
 
 # Meal Plan
 # ShoppingCart
