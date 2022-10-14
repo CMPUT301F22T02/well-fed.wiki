@@ -139,7 +139,7 @@
 ### MealBookActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Displays information about multiple MealPlans at once                                             | MealController              |
+| Displays information about multiple MealPlans at once                                             | MealPlanController          |
 | Allows the user to go to the MealPlanAddActivity                                                  | MealPlanActivity            |                            
 | Allows the user to select an existing MealPlan and then go to the detailed MealPlanActivity       | MealPlan                    |
 
