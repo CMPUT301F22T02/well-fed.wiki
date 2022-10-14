@@ -66,5 +66,13 @@
 |----------------------------------------------------|------------------|
 | Display recipe and its details                     | Recipe           |
 | Display a fragment/view for editing recipe details | RecipeController |
+### RecipeController
+| Responsibilites                                                                                          | Collaborators  |
+|----------------------------------------------------------------------------------------------------------|----------------|
+| Adds a recipe to the list of the recipes and updates RecipeDB and RecipeActivity to reflect the changes. | Recipe         |
+| Sort the list of recipes by title, preparation time, number of servings, or category.                    | RecipeDB       |
+| Add/Delete an ingredient to a recipe and update RecipeDB and RecipeActivity to reflect the changes.      | RecipeActivity |
+
+
 # Meal Plan
 # ShoppingCart
