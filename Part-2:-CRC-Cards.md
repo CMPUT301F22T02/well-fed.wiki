@@ -62,6 +62,15 @@
 
 
 # Recipe
+### RecipeBookActivity
+| Responsibilites                                                                   | Collaborators    |
+|-----------------------------------------------------------------------------------|------------------|
+| Displays the list of Recipes.                                                     | RecipeController |
+| Receives user input for searching a recipe.                                       | RecipeActivity   |
+| Receives user input for sorting recipes by category.                              |                  |
+| Displays a fragment/layout that handles input for adding new recipes to the list. |                  |
+| Receives user input for deleting a recipe.                                        |                  |
+| Receives user input for starting a RecipeActivity                                 |                  |
 
 ### RecipeActivity
 
