@@ -9,7 +9,7 @@
 | Validate any edits made to an ingredient's values                                                 |                             |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |
 
-###IngredientStorageActivity
+### IngredientStorageActivity
 
 | Responsibilites                                                                                               | Collaborators               |
 |---------------------------------------------------------------------------------------------------------------|-----------------------------|
@@ -34,7 +34,7 @@
 | Tell IngredientDB to remove the ingredient                                                       |                           |
 | Tell the Ingredient class to update its values                                                   |                           |
 
-###IngredientDB
+### IngredientDB
 
 | Responsibilites                                                                                                                              | Collaborators               |
 |----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
@@ -44,7 +44,7 @@
 | Read the values of an ingredient in the firebase database                                                                                    |                             |
 | Delete an ingredient in the firebase database                                                                                                |                             |
 
-###Ingredient
+### Ingredient
 
 | Responsibilites                                                               | Collaborators               |
 |-------------------------------------------------------------------------------|-----------------------------|
