@@ -7,7 +7,7 @@ We have assigned each user story a risk level from low-high, and story points on
 
 | User Story Code | User Story Description                                                                                                                                           | Risk level | Story Points |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------ |
-| US 01.01.01     | As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category.                     | high       | 7            |
+| US 01.01.01     | As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category.                     | high       | 6            |
 | US 02.01.01     | As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients.     | high       | 6            |
 | US 02.02.01     | As a meal planner, I want to add an ingredient to a recipe, with a brief description, amount, unit, and ingredient category.                                     | high       | 6            |
 | US 03.01.01     | As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage. | high       | 6            |
