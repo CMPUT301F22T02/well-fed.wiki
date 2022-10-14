@@ -92,8 +92,8 @@
 | Displays details of recipe in it's current state            | RecipeDB         |
 | Receives input for editing or deletion of details of recipe | RecipeController |
 | Validates any edits made to recipe details                  | Recipe           |
-| Receives user input for confirming the edits                |                  |
-| Receives user input for adding ingredients to recipe        |     IngredientStorageActivity             |
+| Receives user input for confirming the edits                |     IngredientStorageActivity                |
+| Receives user input for adding ingredients to recipe        |                  |
 | Starts IngredientStorageActivity to add ingredients         |                  |
 
 ### RecipeController
