@@ -4,7 +4,7 @@
 
 | Responsibilities                                                                                  | Collaborators               |
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
-| Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |
+| Displays the values stored in Ingredients gotten from IngredientList (from IngredientStorageController) | IngredientStorageController |
 | Allow editing or deletion of the values displayed                                                 |                             |
 | Validate any edits made to an ingredient's values                                                 |                             |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |
@@ -13,19 +13,20 @@
 
 | Responsibilities                                                                                              | Collaborators               |
 | ------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| Display each ingredient's description, best before date, location, and ingredient category in IngredientList  | IngredientStorageController |
-| Allow the user to sort the IngredientList by description, best before date, location, and ingredient category | IngredientActivity          |
+| Display each ingredient's description, best before date, location, and ingredient category in IngredientList (from IngredientStorageController) | IngredientStorageController |
+| Allow the user to sort the IngredientList (from IngredientStorageController ) by description, best before date, location, and ingredient category | IngredientActivity          |
 | Allow the user to create an Ingredient                                                                        |                             |
 | Validate created Ingredient                                                                                   |                             |
 | Allow the user to select an Ingredient and go to IngredientActivity                                           |                             |
-| Get the sorted/unsorted IngredientList from IngredientListController                                          |                             |
+| Get the sorted/unsorted IngredientList (from IngredientListController)                                         |                             |
 
 ### IngredientStorageController
 
 | Responsibilities                                                                               | Collaborators             |
 | ---------------------------------------------------------------------------------------------- | ------------------------- |
-| Store a IngredientList which contains all up to date Ingredients contained in the IngredientDB | IngredientStorageActivity |
-| Tell IngredientDB to remove an ingredient                                                      | IngredientDB              |
+| Store a IngredientList which is composed of all Ingredients contained in the IngredientDB      | IngredientStorageActivity |
+| Get and keeps the most current values of every Ingredient in IngredientList                    | IngredientDB              |
+| Tell IngredientDB to remove an ingredient                                                      |                           |
 | Sort the values in IngredientList                                                              |                           |
 | Send the IngredientList (either sorted/unsorted) to IngredientListActivity to be displayed     |                           |
 | Send an Ingredient in IngredientList to IngredientActivity to be displayed                     |                           |
@@ -58,7 +59,7 @@
 | Keeps a location of the ingredient                                            |                             |
 | Keeps the amount of the ingredient                                            |                             |
 | Keeps the ingredient category of the ingredient                               |                             |
-| Get and keeps the most current values of the Ingredient from the IngredientDB |                             |
+|                                                                               |                             |
 
 # Recipe
 
