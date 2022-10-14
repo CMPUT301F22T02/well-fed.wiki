@@ -1,8 +1,9 @@
 # Ingredient
 
-| IngredientActivity                                                                                |                             |   |   |   |
-|---------------------------------------------------------------------------------------------------|-----------------------------|---|---|---|
+### IngredientActivity
+
 | _Responsibilites_                                                                                 | _Collaborators_             |   |   |   |
+|---------------------------------------------------------------------------------------------------|-----------------------------|---|---|---|
 | Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |   |   |   |
 | Allow editing or deletion of the values displayed                                                 |                             |   |   |   |
 | Validate any edits made to an ingredient's values                                                 |                             |   |   |   |
