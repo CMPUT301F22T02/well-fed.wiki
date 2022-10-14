@@ -145,14 +145,47 @@
 | Keeps the meal category (breakfast/lunch/dinner) that a meal is for                               |                             |
 
 # ShoppingCart
+### ShoppingCart
+
+| Responsibilities                                                                                        | Collaborators             |
+|---------------------------------------------------------------------------------------------------------|---------------------------|
+| Stores a list of ingredients user wants to buy                                                          | Ingredient                |
+| Stores a list of ingredients user has to buy based on ingredient storage and meal plan (automated)      | IngredientStorageActivity |
+| Sorts the values in IngredientList                                                                      |                           |
+| Sorts ingredient in list by description or category                                                     |                           |
+| Notes whether an ingredient in the list has been picked up                                              |                           |
+| Updates, adds or deletes ingredients                                                                    |                           |
+| Filters list based on category                                                                          |                           |
+
 ### ShoppingCartActivity
 
-| Responsibilities                                                                                 | Collaborators             |
-|--------------------------------------------------------------------------------------------------|---------------------------|
-| Store a list of ingredients user wants to buy                                                    | IngredientStorageActivity |
-| Store a list of ingredients user has to buy based on ingredient storage and meal plan (automated)| IngredientDB              |
-| Sort the values in IngredientList                                                                |                           |
-| Sorts ingredient in list by description or category                                              |                           |
-| Note whether an ingredient in the list has been picked up                                        |                           |
-| Update, add or delete ingredients                                                                |                           |
-| Filter list based on category                                                                    |                           |
+| Responsibilities                                                                                        | Collaborators             |
+|---------------------------------------------------------------------------------------------------------|---------------------------|
+| Displays a list of ingredients that needs to be purchased                                               | ShoppingCart              |
+| Displays the list of ingredients after sorting                                                          | ShoppingCartController    |
+| Displays pick-up status                                                                                 |                           |
+| Reminds user to add picked-up ingredients to ShoppingCartDB                                             |                           |
+| Displays ingredients after filtering                                                                    |                           |
+
+### ShoppingCartController
+
+| Responsibilities                                                                                        | Collaborators             |
+|---------------------------------------------------------------------------------------------------------|---------------------------|
+| Stores a list of ingredients user wants to buy                                                          | Ingredient                |
+| Stores a list of ingredients user has to buy based on ingredient storage and meal plan (automated)      | IngredientStorageActivity |
+| Sorts the values in IngredientList                                                                      |                           |
+| Sorts ingredient in list by description or category                                                     |                           |
+| Notes whether an ingredient in the list has been picked up                                              |                           |
+| Updates, adds or deletes ingredients                                                                    |                           |
+| Filters list based on category                                                                          |                           |
+
+### ShoppingCartDB
+
+| Responsibilities                                                                                        | Collaborators             |
+|---------------------------------------------------------------------------------------------------------|---------------------------|
+| Connects with the Firebase database                                                                     |                           |
+| Stores Ingredient objects in Firebase database                                                          |                           |
+| Updates Ingredient objects in Firebase database                                                         |                           |
+| Deletes Ingredient objects in Firebase database                                                         |                           |
+
+
