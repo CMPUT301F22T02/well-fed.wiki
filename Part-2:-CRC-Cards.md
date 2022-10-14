@@ -112,7 +112,7 @@
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Displays information about multiple MealPlans at once                                             | MealController              |
-| Allows the user to go to the MealAddActivity                                                      | MealPlanActivity            |                             | Takes input from user that indicates removing a MealPlan                                          | MealPlan                    |
+| Allows the user to go to the MealPlanAddActivity                                                  | MealPlanActivity            |                             | Takes input from user that indicates removing a MealPlan                                          | MealPlan                    |
 | Allows the user to select an existing MealPlan and then go to the detailed MealPlanActivity       |                             |
 
 ### MealPlanAddActivity
@@ -120,13 +120,13 @@
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Takes input from a user that indicates a new MealPlan, with selected recipes and ingredients      | MealPlanController          |
 | Takes input from a user that indicates serving size of the new MealPlan                           | MealPlan                    |                             | Validates user input                                                                              |                             |
-| Upon user confirmation, sends new Meal information to MealPlanController                          |                             |                    |                |
+| Upon user confirmation, sends new Meal information to MealPlanController                          |                             |  
 
 ### MealPlanController
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Gets any user-made confirmed changes from MealPlanActivity                                        | MealPlanDB                  |
-| Gets any user-made new Meals from MealAddActivity                                                 | MealPlanActivity            |                             | Updates MealPlanDB by adding a MealPlan                                                           | MealBookActivity            |
+| Gets any user-made new Meals from MealPlanAddActivity                                             | MealPlanActivity            |                             | Updates MealPlanDB by adding a MealPlan                                                           | MealBookActivity            |
 | Updates MealPlanDB by removing a MealPlan                                                         | MealPlanAddActivity         |
 | Updates MealPlanDB by editing a MealPlan                                                          |                             |
 | Provides MealBookActivity with a List of all MealPlans (MealList), queried from MealPlanDB        |                             |
