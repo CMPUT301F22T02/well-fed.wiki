@@ -17,22 +17,22 @@
 | Allow the user to sort the IngredientList by description, best before date, location, and ingredient category | IngredientActivity          |
 | Allow the user to create an Ingredient                                                                        |                             |
 | Validate created Ingredient                                                                                   |                             |
-| Allow the user to select an Ingredeint and go to IngredientActivity                                           |                             |
+| Allow the user to select an Ingredient and go to IngredientActivity                                           |                             |
 | Get the sorted/unsorted IngredientList from IngredientListController                                          |                             |
 
 ### IngredientStorageController
 
-| Responsibilities                                                                                 | Collaborators             |
-| ------------------------------------------------------------------------------------------------ | ------------------------- |
-| Store a IngredientList which contains all up to date Ingredients containined in the IngredientDB | IngredientStorageActivity |
-| Tell IngredientDB to remove an ingredient                                                        | IngredientDB              |
-| Sort the values in IngredientList                                                                |                           |
-| Send the IngredientList (either sorted/unsorted) to IngredientListActivity to be displayed       |                           |
-| Send an Ingredient in IngredientList to IngredientActivity to be displayed                       |                           |
-| Tell the IngredientDB about changes made in IngredientActitivty                                  |                           |
-| Tell the IngredientDB about changes made in IngredientListActitivty                              |                           |
-| Tell IngredientDB to remove the ingredient                                                       |                           |
-| Tell the Ingredient class to update its values                                                   |                           |
+| Responsibilities                                                                               | Collaborators             |
+| ---------------------------------------------------------------------------------------------- | ------------------------- |
+| Store a IngredientList which contains all up to date Ingredients contained in the IngredientDB | IngredientStorageActivity |
+| Tell IngredientDB to remove an ingredient                                                      | IngredientDB              |
+| Sort the values in IngredientList                                                              |                           |
+| Send the IngredientList (either sorted/unsorted) to IngredientListActivity to be displayed     |                           |
+| Send an Ingredient in IngredientList to IngredientActivity to be displayed                     |                           |
+| Tell the IngredientDB about changes made in IngredientActitivty                                |                           |
+| Tell the IngredientDB about changes made in IngredientListActitivty                            |                           |
+| Tell IngredientDB to remove the ingredient                                                     |                           |
+| Tell the Ingredient class to update its values                                                 |                           |
 
 ### IngredientDB
 
