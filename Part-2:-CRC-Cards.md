@@ -121,7 +121,8 @@
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Displays one Meal's information obtained from MealPlanController                                  | MealPlanController          |
-| Takes input from a user that indicates deleting MealPlan                                          | MealPlanActivity            |                             | Takes input from a user that indicates editing MealPlan                                           |                             |
+| Takes input from a user that indicates deleting MealPlan                                          | MealPlanActivity            |
+| Takes input from a user that indicates editing MealPlan                                           |                             |                             
 | Upon user confirmation, sends new MealPlan information to MealPlanController                      |                             |
 | Allows user to navigate back to the MealBookActivity when done                                    |                             |
 
