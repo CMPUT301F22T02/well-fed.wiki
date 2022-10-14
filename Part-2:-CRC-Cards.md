@@ -101,52 +101,52 @@
 
 # Meal Plan
 
-### MealActivity
-| Responsibilities                                                                                  | Collaborators               |
-|---------------------------------------------------------------------------------------------------|-----------------------------|
-| Takes input from a user that indicates a new Meal, with selected recipes and ingredients          | MealController              |
-| Takes input from a user that indicates serving size of the new Meal                               |                             |                             | Validates user input                                                                              |                             |
-| Upon user confirmation, sends new Meal information to MealController                              |                             |
-
 ### MealPlanActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Displays information about multiple Meals at once                                                 | MealController              |
-| Allows the user to go to the MealAddActivity                                                      | MealActivity                |                             | Takes input from user that indicates removing a Meal from the meal plan                           |                             |
-| Allows the user to select an already-existing Meal and then go to the detailed MealActivity       |                             |
+| Takes input from a user that indicates a new MealPlan, with selected recipes and ingredients      | MealPlanController          |
+| Takes input from a user that indicates serving size of the new MealPlan                           |                             |                             | Validates user input                                                                              |                             |
+| Upon user confirmation, sends new MealPlan information to MealPlanController                      |                             |
 
-### MealAddActivity
+### MealBookActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Takes input from a user that indicates a new Meal, with selected recipes and ingredients          | MealController              |
-| Takes input from a user that indicates serving size of the new Meal                               |                             |                             | Validates user input                                                                              |                             |
-| Upon user confirmation, sends new Meal information to MealController                              |                             |                    |                |
+| Displays information about multiple MealPlans at once                                             | MealController              |
+| Allows the user to go to the MealAddActivity                                                      | MealPlanActivity            |                             | Takes input from user that indicates removing a MealPlan                                          | MealPlan                    |
+| Allows the user to select an existing MealPlan and then go to the detailed MealPlanActivity       |                             |
 
-### MealController
+### MealPlanAddActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Gets any user-made confirmed changes from MealActivity                                            | MealDB                      |
-| Gets any user-made new Meals from MealAddActivity                                                 | MealActivity                |                             | Updates MealDB by adding a Meal                                                                   | MealPlanActivity            |
-| Updates MealDB by removing a Meal                                                                 | MealAddActivity             |
-| Updates MealDB by editing a Meal                                                                  |                             |
-| Provides MealPlanActivity with a List of all Meals (MealList), queried from MealDB                |                             |
-| Provides MealActivity with one Meal object to display, queried from MealDB                        |                             |
+| Takes input from a user that indicates a new MealPlan, with selected recipes and ingredients      | MealPlanController          |
+| Takes input from a user that indicates serving size of the new MealPlan                           | MealPlan                    |                             | Validates user input                                                                              |                             |
+| Upon user confirmation, sends new Meal information to MealPlanController                          |                             |                    |                |
 
-### MealDB
+### MealPlanController
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Connects with the Firebase Firestore database                                                               |                             |
-| Stores a new Meal in the Firebase Firestore database                                                        |                             |                             | Executes queries on Firebase database and returns result                                          |                             |
-| Updates Meals stored in Firebase Firestore database                                                         |                             |
-| Deletes a Meal from the Firebase Firestore database                                                         |                             |
+| Gets any user-made confirmed changes from MealPlanActivity                                        | MealPlanDB                  |
+| Gets any user-made new Meals from MealAddActivity                                                 | MealPlanActivity            |                             | Updates MealPlanDB by adding a MealPlan                                                           | MealBookActivity            |
+| Updates MealPlanDB by removing a MealPlan                                                         | MealPlanAddActivity         |
+| Updates MealPlanDB by editing a MealPlan                                                          |                             |
+| Provides MealBookActivity with a List of all MealPlans (MealList), queried from MealPlanDB        |                             |
+| Provides MealPlanActivity with one MealPlan object to display, queried from MealPlanDB            |                             |
 
-### Meal
+### MealPlanDB
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Keeps a recipe list for the meal                                                                  |                             |
-| Keeps an ingredient list for the meal                                                             |                             |                             | Keeps the date that a meal is planned to be prepared on                                           |                             |
+| Connects with the Firebase Firestore database                                                     | MealPlan                    |
+| Stores a new MealPlan in the Firebase Firestore database                                          |                             |                             | Executes queries on Firebase database and returns result                                          |                             |
+| Updates MealPlans stored in Firebase Firestore database                                           |                             |
+| Deletes a MealPlan from the Firebase Firestore database                                           |                             |
+
+### MealPlan
+| Responsibilities                                                                                  | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Keeps a recipe list                                                                               | Recipe                      |
+| Keeps an ingredient list                                                                          | Ingredient                  |                             | Keeps the date that a meal is planned to be prepared on                                           |                             |
 | Keeps the date that a meal is planned to be eaten on                                              |                             |
-| Keeps the meal category (breakfast/lunch/dinner) that a meal is for                               |                             |
+| Keeps the MealPlan category (breakfast/lunch/dinner)                                              |                             |
 # ShoppingCart
 
 ### ShoppingCartActivity
