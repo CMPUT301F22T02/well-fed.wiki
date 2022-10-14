@@ -54,8 +54,8 @@
 
 | Responsibilities                                                              | Collaborators               |
 | ----------------------------------------------------------------------------- | --------------------------- |
-| Keeps a brief description of the ingredient                                   | IngredientDB                |
-| Keeps a best before date of the ingredient                                    | IngredientStorageController |
+| Keeps a brief description of the ingredient                                   | IngredientStorageController |
+| Keeps a best before date of the ingredient                                    |                             |
 | Keeps a location of the ingredient                                            |                             |
 | Keeps the amount of the ingredient                                            |                             |
 | Keeps the ingredient category of the ingredient                               |                             |
