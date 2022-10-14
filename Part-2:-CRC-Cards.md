@@ -22,8 +22,7 @@
 | ------------------------------------------------------------------------------------------------------------- | --------------------------- |
 | Display each ingredient's description, best before date, location, and ingredient category in IngredientList (from IngredientStorageController) | IngredientStorageController |
 | Allow the user to sort the IngredientList (from IngredientStorageController) by description, best before date, location, and ingredient category | IngredientActivity          |
-| Allow the user to create an Ingredient                                                                        |                             |
-| Validate created Ingredient                                                                                   |                             |
+| Allow the user to create an Ingredient                                                                        |                             |                         |
 | Allow the user to select an Ingredient and go to IngredientActivity                                           |                             |
 | Get the sorted/unsorted IngredientList (from IngredientStorageController)                                         |                             |
 
