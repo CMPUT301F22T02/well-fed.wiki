@@ -26,7 +26,7 @@
 | ---------------------------------------------------------------------------------------------- | ------------------------- |
 | Store a IngredientList which is composed of all Ingredients contained in the IngredientDB      | IngredientStorageActivity |
 | Get and keeps the most current values of every Ingredient in IngredientList                    | IngredientDB              |
-| Get the most current brief description for every the Ingredient in IngredientList from IngredientDB                                   |                           |
+| Get the most current brief description for every the Ingredient in IngredientList from IngredientDB                                   | Ingredient                          |
 | Gets the most current best before date for every the Ingredient in IngredientList from IngredientDB                                    |                           |
 | Gets the most current location for every the Ingredient in IngredientList from IngredientDB                                           |                           |
 | Gets the most current amount for every the Ingredient in IngredientList from IngredientDB                                           |                           |
