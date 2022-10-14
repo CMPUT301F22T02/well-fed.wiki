@@ -194,7 +194,8 @@
 | Validates user input                                                      | ShoppingCart   |
 | Tells ShoppingCartDB to add an Ingredient Object based on ShoppingCart    | ShoppingCartDB |
 | Tells ShoppingCartDB to update an Ingredient Object based on ShoppingCart | IngredientDB   |
-| Tells ShoppingCartDB to delete an Ingredient Object based on ShoppingCart |                |
+| Tells ShoppingCartDB to delete an Ingredient Object based on ShoppingCart |     MealPlanDB           |
+| Tells ShoppingCartDB to add, update, delete Ingredient Object based on MealPlan | |
 | Removes a picked-up ingredient from both ShoppingCartDB and ShoppingCart  |                |
 
 ### ShoppingCartDB
