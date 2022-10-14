@@ -2,7 +2,7 @@
 
 ### IngredientActivity
 
-| _Responsibilites_                                                                                 | _Collaborators_             |   |   |   |
+|  Responsibilites                                                                                  |  Collaborators              |   |   |   |
 |---------------------------------------------------------------------------------------------------|-----------------------------|---|---|---|
 | Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |   |   |   |
 | Allow editing or deletion of the values displayed                                                 |                             |   |   |   |
