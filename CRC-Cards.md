@@ -1,6 +1,6 @@
 # Ingredient
 # Recipe
-| RecipeActivity                                     |                  |
+| RecipeActivity  1                                   |                  |
 |----------------------------------------------------|------------------|
 | Responsibilites                                    | Collaborators    |
 | Display recipe and its details                     | Recipe           |
