@@ -8,5 +8,8 @@
 ## Storyboard: Recipe
 
 ## Storyboard: Meal Plan
+![MealPlannerFigma](https://user-images.githubusercontent.com/71156802/195937496-fbc9af7b-dfe7-415f-b56e-531da460479d.png)
+
 
 ## Storyboard: Shopping List
+![ShoppingCartFigma](https://user-images.githubusercontent.com/71156802/195937511-eb16123f-1547-4852-ac09-896d635a1fcc.png)
