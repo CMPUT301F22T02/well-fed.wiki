@@ -26,6 +26,11 @@
 | ---------------------------------------------------------------------------------------------- | ------------------------- |
 | Store a IngredientList which is composed of all Ingredients contained in the IngredientDB      | IngredientStorageActivity |
 | Get and keeps the most current values of every Ingredient in IngredientList                    | IngredientDB              |
+| Get the most current brief description for every the Ingredient in IngredientList from IngredientDB                                   |                           |
+| Gets the most current best before date for every the Ingredient in IngredientList from IngredientDB                                    |                           |
+| Gets the most current location for every the Ingredient in IngredientList from IngredientDB                                           |                           |
+| Gets the most current amount for every the Ingredient in IngredientList from IngredientDB                                           |                           |
+| Gets the most current ingredient category for every the Ingredient in IngredientList from IngredientDB                              |                           |
 | Tell IngredientDB to remove an ingredient                                                      |                           |
 | Sort the values in IngredientList                                                              |                           |
 | Send the IngredientList (either sorted/unsorted) to IngredientListActivity to be displayed     |                           |
@@ -49,11 +54,11 @@
 
 | Responsibilities                                                              | Collaborators               |
 | ----------------------------------------------------------------------------- | --------------------------- |
-| Gets a brief description of the Ingredient from IngredientDB                  | IngredientDB                |
-| Gets a best before date of the Ingredient from IngredientDB                   | IngredientStorageController |
-| Gets a location of the Ingredient from IngredientDB                           |                             |
-| Gets the amount of the Ingredient from IngredientDB                           |                             |
-| Gets the ingredient category of the Ingredient from IngredientDB              |                             |
+| Keeps a brief description of the ingredient                                   | IngredientDB                |
+| Keeps a best before date of the ingredient                                    | IngredientStorageController |
+| Keeps a location of the ingredient                                            |                             |
+| Keeps the amount of the ingredient                                            |                             |
+| Keeps the ingredient category of the ingredient                               |                             |
 
 
 # Recipe
