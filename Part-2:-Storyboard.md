@@ -5,7 +5,7 @@
 
 ## Storyboard: Ingredient
 ![StoryboardIngredientFigma1](https://user-images.githubusercontent.com/18170455/195940897-07f26ec6-91ff-4c40-8694-da481f9f6cd0.png)
-![StoryboardIngredientFigma2](https://user-images.githubusercontent.com/18170455/195941285-b5838648-a283-46c1-9171-b3079de46cfd.png)
+![StoryboardIngredientFigma2](https://user-images.githubusercontent.com/18170455/195941522-1224ce09-4ed5-4993-932c-d25b3b892dad.png)
 
 ## Storyboard: Recipe
 
