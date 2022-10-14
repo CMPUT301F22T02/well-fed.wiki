@@ -145,3 +145,14 @@
 | Keeps the meal category (breakfast/lunch/dinner) that a meal is for                               |                             |
 
 # ShoppingCart
+### ShoppingCartActivity
+
+| Responsibilities                                                                                 | Collaborators             |
+|--------------------------------------------------------------------------------------------------|---------------------------|
+| Store a list of ingredients user wants to buy                                                    | IngredientStorageActivity |
+| Store a list of ingredients user has to buy based on ingredient storage and meal plan (automated)| IngredientDB              |
+| Sort the values in IngredientList                                                                |                           |
+| Sorts ingredient in list by description or category                                              |                           |
+| Note whether an ingredient in the list has been picked up                                        |                           |
+| Update, add or delete ingredients                                                                |                           |
+| Filter list based on category                                                                    |                           |
