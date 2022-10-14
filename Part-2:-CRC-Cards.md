@@ -120,16 +120,17 @@
 ### MealPlanActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Takes input from a user that indicates a new MealPlan, with selected recipes and ingredients      | MealPlanController          |
-| Takes input from a user that indicates serving size of the new MealPlan                           |                             |                             | Validates user input                                                                              |                             |
+| Displays one Meal's information obtained from MealPlanController                                  | MealPlanController          |
+| Takes input from a user that indicates deleting MealPlan                                          | MealPlanActivity            |                             | Takes input from a user that indicates editing MealPlan                                           |                             |
 | Upon user confirmation, sends new MealPlan information to MealPlanController                      |                             |
+| Allows user to navigate back to the MealBookActivity when done                                    |                             |
 
 ### MealBookActivity
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Displays information about multiple MealPlans at once                                             | MealController              |
-| Allows the user to go to the MealPlanAddActivity                                                  | MealPlanActivity            |                             | Takes input from user that indicates removing a MealPlan                                          | MealPlan                    |
-| Allows the user to select an existing MealPlan and then go to the detailed MealPlanActivity       |                             |
+| Allows the user to go to the MealPlanAddActivity                                                  | MealPlanActivity            |                            
+| Allows the user to select an existing MealPlan and then go to the detailed MealPlanActivity       | MealPlan                    |
 
 ### MealPlanAddActivity
 | Responsibilities                                                                                  | Collaborators               |
