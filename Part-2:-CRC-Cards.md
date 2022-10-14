@@ -44,8 +44,8 @@
 
 | Responsibilities                                                                                                                                       | Collaborators               |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| Connects with the Firebase Firestore database                                                                                                          | Ingredient                  |
-| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | IngredientStorageController |
+| Connects with the Firebase Firestore database                                                                                                          | |
+| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | |
 | Update the values of an ingredient in the Firebase Firestore database                                                                                  |                             |
 | Read the values of an ingredient in the Firebase Firestore database                                                                                    |                             |
 | Delete an ingredient in the Firebase Firestore database                                                                                                |                             |
@@ -54,7 +54,7 @@
 
 | Responsibilities                                                              | Collaborators               |
 | ----------------------------------------------------------------------------- | --------------------------- |
-| Keeps a brief description of the ingredient                                   | IngredientStorageController |
+| Keeps a brief description of the ingredient                                   | |
 | Keeps a best before date of the ingredient                                    |                             |
 | Keeps a location of the ingredient                                            |                             |
 | Keeps the amount of the ingredient                                            |                             |
