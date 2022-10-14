@@ -2,12 +2,12 @@
 
 ### IngredientActivity
 
-|  Responsibilites                                                                                  |  Collaborators              |   |   |   |
-|---------------------------------------------------------------------------------------------------|-----------------------------|---|---|---|
-| Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |   |   |   |
-| Allow editing or deletion of the values displayed                                                 |                             |   |   |   |
-| Validate any edits made to an ingredient's values                                                 |                             |   |   |   |
-| If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |   |   |   |
+| Responsibilites                                                                                   | Collaborators               |
+|---------------------------------------------------------------------------------------------------|-----------------------------|
+| Displays the values stored in Ingredients gotten from IngredientController                        | IngredientStorageController |
+| Allow editing or deletion of the values displayed                                                 |                             |
+| Validate any edits made to an ingredient's values                                                 |                             |
+| If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |
 
 # Recipe
 | RecipeActivity                                     |                  |
