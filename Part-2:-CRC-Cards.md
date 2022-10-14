@@ -211,8 +211,8 @@
 | Responsibilities                                                                                   | Collaborators             |
 | -------------------------------------------------------------------------------------------------- | ------------------------- |
 | Keeps a list of ingredients user wants to buy                                                      | Ingredient                |
-| Keeps a list of ingredients user has to buy based on ingredient storage and meal plan (automated)  | IngredientStorageActivity |
-| Sorts ingredient in list by description or category                                                | ShoppingCartController    |
-| Notes whether an ingredient in the list has been picked up                                         | MealPlan                  |
+| Keeps a list of ingredients user has to buy based on ingredient storage and meal plan (automated)  | MealPlan                  |
+| Sorts ingredient in list by description or category                                                |                           |
+| Notes whether an ingredient in the list has been picked up                                         |                           |
 | Updates, adds or deletes ingredients                                                               |                           |
 | Filters list based on category                                                                     |                           |
