@@ -151,8 +151,8 @@
 |---------------------------------------------------------------------------------------------------------|---------------------------|
 | Stores a list of ingredients user wants to buy                                                          | Ingredient                |
 | Stores a list of ingredients user has to buy based on ingredient storage and meal plan (automated)      | IngredientStorageActivity |
-| Sorts the values in IngredientList                                                                      |                           |
-| Sorts ingredient in list by description or category                                                     |                           |
+| Sorts the values in IngredientList                                                                      | MealPlan                  |
+| Sorts ingredient in list by description or category                                                     | ShoppingCartController    |
 | Notes whether an ingredient in the list has been picked up                                              |                           |
 | Updates, adds or deletes ingredients                                                                    |                           |
 | Filters list based on category                                                                          |                           |
@@ -171,13 +171,10 @@
 
 | Responsibilities                                                                                        | Collaborators             |
 |---------------------------------------------------------------------------------------------------------|---------------------------|
-| Stores a list of ingredients user wants to buy                                                          | Ingredient                |
-| Stores a list of ingredients user has to buy based on ingredient storage and meal plan (automated)      | IngredientStorageActivity |
-| Sorts the values in IngredientList                                                                      |                           |
-| Sorts ingredient in list by description or category                                                     |                           |
-| Notes whether an ingredient in the list has been picked up                                              |                           |
-| Updates, adds or deletes ingredients                                                                    |                           |
-| Filters list based on category                                                                          |                           |
+| Tells ShoppingCartDB to add an Ingredient Object based on ShoppingCart                                  | ShoppingCartDB            |
+| Tells ShoppingCartDB to update an Ingredient Object based on ShoppingCart                               | ShoppingCart              |
+| Tells ShoppingCartDB to delete an Ingredient Object based on ShoppingCart                               |                           |
+| Remove a picked-up ingredient from both ShoppingCartDB and ShoppingCart                                 |                           |
 
 ### ShoppingCartDB
 
