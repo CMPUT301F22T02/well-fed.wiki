@@ -118,7 +118,7 @@
 
 | Responsibilites                          | Collaborators    |
 | ---------------------------------------- | ---------------- |
-| Keeps Title of the recipe.               |                  |
+| Keeps Title of the recipe.               |     Ingredient   |
 | Keeps Preparation time of the recipe.    |                  |
 | Keeps number of servings.                |                  |
 | Keeps Category of the recipe.            |                  |
