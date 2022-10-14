@@ -3,7 +3,7 @@
 ## Storyboard: Bottom App Bar Navigation
 
 ## Storyboard: Ingredient
-![Storyboard: Ingredient](https://user-images.githubusercontent.com/18170455/195937612-73d81916-2e6c-4eb6-8c8f-7debdf6f86a5.png)
+![StoryboardIngredientFigma](https://user-images.githubusercontent.com/18170455/195937798-7eccdeed-02fe-49ca-9d0e-0db05484a2e7.png)
 
 ## Storyboard: Recipe
 
