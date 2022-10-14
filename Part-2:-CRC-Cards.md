@@ -85,6 +85,7 @@
 | Display recipe and it's details.               | Recipe           |
 | Display a fragment for editing recipe details. | RecipeController |
 | Validate user input for editing recipe.        |                  |
+| Validate user input for adding ingredient to recipe       |                  |
 
 ### RecipeController
 
