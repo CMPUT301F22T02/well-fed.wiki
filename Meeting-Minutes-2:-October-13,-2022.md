@@ -10,6 +10,9 @@
 ## Takeaways
 - Use Javadocs to document our code - creates a HTML version of our documentation
 - Use JUnit Version 5 to create test cases for our code
+- Update CRC cards taking TA feedback into account
+- Update StoryBoards and add it to the project wiki [external links will not be graded]
+- Use github issues as means of communication and discussion
 
 ## Prepared Questions
 ### Issue: [#1](../../issues/1)
