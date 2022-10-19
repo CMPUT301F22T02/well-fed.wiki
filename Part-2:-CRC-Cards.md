@@ -43,7 +43,6 @@
 | Send an Ingredient in IngredientList to IngredientActivity to be displayed                     |                           |
 | Tell the IngredientDB about changes made in IngredientActitivty                                |                           |
 | Tell the IngredientDB about changes made in IngredientListActitivty                            |                           |
-| Tell IngredientDB to remove the ingredient                                                     |                           |
 | Tell the Ingredient class to update its values                                                 |                           |
 
 ### IngredientDB
