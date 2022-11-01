@@ -1,6 +1,6 @@
 # Meeting Minutes 3 - October 20, 2022
 ## Attendance
-- [] Akshat (sick)
+- [ ] Akshat (sick)
 - [x] Madison
 - [x] Manpreet
 - [x] Steven
