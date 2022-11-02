@@ -1,4 +1,4 @@
-# Meeting Minutes 3 - October 20, 2022
+# Meeting Minutes 4 - October 27, 2022
 ## Attendance
 - [ ] Akshat (sick)
 - [x] Madison
