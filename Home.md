@@ -28,4 +28,10 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
      * [Storyboard - diagram app layout](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-StoryBoard)
      * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-CRC-Cards)
 * Part 3:
+     * [Product Backlog - lists all user stories](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Product-Backlog)
+     * [Kanban board - tracks user stories in progress](https://github.com/orgs/CMPUT301F22T02/projects/2)
+     * [Storyboard - diagram app layout](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Storyboard)
+     * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-CRC-Cards)
+     * [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
+     * [UML diagram](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-UML)
 * Part 4: 
