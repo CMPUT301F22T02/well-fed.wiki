@@ -42,7 +42,7 @@ Our system has a bottom app bar, which allows us to navigate between different s
 ### What went well?
 - We were able to closely align our UI at this point with the storyboard, so our implemented UI design looked great. Also, entity and database classes were thoroughly tested before PRs were made.
 ### What could be improved?
-- We could 
+- We could assign multiple individuals to work on one user story, so we do not have one person working on a user story over many weeks due to high risk.
 
 ## Sprint Review
 ### Work completed
@@ -66,8 +66,7 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 
 ## Sprint Retrospective
 ### What went well?
-- We were able to create a working MealPlan page, with most functionality
-- We were able to 
+- We were able to focus our efforts on completing many user stories in this sprint. Our work was very directed towards completion, and many team members worked together to finish.
 ### What could be improved?
 - Database classes block main thread, so there is an issue with integrating database with the UI, even though it passes test cases.
 - Since many classes were in development, UML creation had to wait until our design was finalized.
@@ -75,8 +74,11 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 
 ## Sprint Review
 ### Work completed
-- 
+- See all issues with the half-way-checkpoint-completed tag for details on all completed user stories by this point. 
 ### Work not completed
-- There were some tests left out by the halfway checkpoint.
+- There were some tests/Javadocs left out.
+- Database connection class was not fully completed.
+- Swipe to edit/delete for Shopping Cart page was not able to be completed at this point.
 ### Current system state
-- Our system supports adding MealPlans, deleting MealPlans, adding Ingredients, viewing Ingredients, viewing ShoppingCart, 
+- See all issues with the half-way-checkpoint-completed tag for details on all completed user stories. Our app also has database connection in some key areas.
+- Our system has complete Javadocs for all entity classes.
