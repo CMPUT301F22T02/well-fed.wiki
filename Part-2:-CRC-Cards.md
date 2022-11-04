@@ -6,13 +6,14 @@
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
 | Displays the values stored in Ingredients gotten from IngredientList (from IngredientStorageController) | IngredientStorageController |
 | Display a button that lets the user edit this ingredient in  IngredientEditActivity               | IngredientEditActivity |
+| Display a button that lets the user edit this ingredient in  IngredientEditActivity               | Ingredient             |
 
 ### IngredientEditActivity
 
 | Responsibilities                                                                                  | Collaborators               |
 | ------------------------------------------------------------------------------------------------- | --------------------------- |
 | Displays the values stored in Ingredients gotten from IngredientList (from IngredientStorageController) | IngredientStorageController |
-| Allow editing or deletion of the values displayed                                                 |                             |
+| Allow editing or deletion of the values displayed                                                 |   Ingredient               |
 | Validate any edits made to an ingredient's values                                                 |                             |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController |                             |
 
@@ -22,7 +23,7 @@
 | ------------------------------------------------------------------------------------------------------------- | --------------------------- |
 | Display each ingredient's description, best before date, location, and ingredient category in IngredientList (from IngredientStorageController) | IngredientStorageController |
 | Allow the user to sort the IngredientList (from IngredientStorageController) by description, best before date, location, and ingredient category | IngredientActivity          |
-| Allow the user to create an Ingredient                                                                        |                             |                         |
+| Allow the user to create an Ingredient                                                                        |                                Ingredient          |
 | Allow the user to select an Ingredient and go to IngredientActivity                                           |                             |
 | Get the sorted/unsorted IngredientList (from IngredientStorageController)                                         |                             |
 
@@ -49,7 +50,7 @@
 
 | Responsibilities                                                                                                                                       | Collaborators               |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| Connects with the Firebase Firestore database                                                                                                          | |
+| Connects with the Firebase Firestore database                                                                                                          | Ingredient |
 | Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | |
 | Update the values of an ingredient in the Firebase Firestore database                                                                                  |                             |
 | Read the values of an ingredient in the Firebase Firestore database                                                                                    |                             |
@@ -72,7 +73,7 @@
 |-----------------------------------------------------------------------------------|------------------|
 | Displays the list of Recipes.                                                     | RecipeController |
 | Receives user input for searching a recipe.                                       | RecipeActivity   |
-| Receives user input for sorting recipes by category.                              |                  |
+| Receives user input for sorting recipes by category.                              | Recipe           |
 | Displays a fragment/layout that handles input for adding new recipes to the list. |                  |
 | Receives user input for deleting a recipe.                                        |                  |
 | Receives user input for starting a RecipeActivity                                 |                  |
@@ -131,7 +132,7 @@
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Displays one Meal's information obtained from MealPlanController                                  | MealPlanController          |
 | Takes input from a user that indicates deleting MealPlan                                          | MealPlanActivity            |
-| Takes input from a user that indicates editing MealPlan                                           |                             |                             
+| Takes input from a user that indicates editing MealPlan                                           | MealPlan                    |                             
 | Upon user confirmation, sends new MealPlan information to MealPlanController                      |                             |
 | Allows user to navigate back to the MealBookActivity when done                                    |                             |
 
@@ -155,7 +156,7 @@
 | Gets any user-made confirmed changes from MealPlanActivity                                        | MealPlanDB                  |
 | Gets any user-made new Meals from MealPlanAddActivity                                             | MealPlanActivity            |                             | Updates MealPlanDB by adding a MealPlan                                                           | MealBookActivity            |
 | Updates MealPlanDB by removing a MealPlan                                                         | MealPlanAddActivity         |
-| Updates MealPlanDB by editing a MealPlan                                                          |                             |
+| Updates MealPlanDB by editing a MealPlan                                                          | MealPlan                    |
 | Provides MealBookActivity with a List of all MealPlans (MealList), queried from MealPlanDB        |                             |
 | Provides MealPlanActivity with one MealPlan object to display, queried from MealPlanDB            |                             |
 
@@ -180,9 +181,9 @@
 
 | Responsibilities                                            | Collaborators          |
 | ----------------------------------------------------------- | ---------------------- |
-| Displays a list of ingredients that needs to be purchased   | ShoppingCart           |
+| Displays information about all of the Ingredients that need to be purchased   | ShoppingCart           |
 | Displays the list of ingredients after sorting              | ShoppingCartController |
-| Displays pick-up status                                     |                        |
+| Displays pick-up status                                     | Ingredient             |
 | Reminds user to add picked-up ingredients to ShoppingCartDB |                        |
 | Displays ingredients after filtering                        |                        |
 
@@ -201,7 +202,7 @@
 
 | Responsibilities                                          | Collaborators |
 | --------------------------------------------------------- | ------------- |
-| Connects with the Firebase Firestore database             |               |
+| Connects with the Firebase Firestore database             |  Ingredient   |
 | Stores Ingredient objects in Firebase Firestore database  |               |
 | Updates Ingredient objects in Firebase Firestore database |               |
 | Deletes Ingredient objects in Firebase Firestore database |               |
