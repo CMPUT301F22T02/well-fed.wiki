@@ -61,7 +61,7 @@ Our app has the ability to use entity classes, and has tested
 - AP: Work on adding, deleting, editing, viewing Ingredients ([US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1), [US 01.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/2), [US 01.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/3), [US 01.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/4)), [US 01.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/5), ) (estimated time: 10 hours)
 - Manpreet: Work on viewing individual Recipes and adding/editing them ([US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7), [US 02.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/8), [US 02.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/10), [US 02.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/12)) (estimated time: 11 hours)
 - Steven: Work on displaying MealPlans, adding, editing, and deleting them ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) (estimated time: 10 hours)
-- Madison: Implement database classes for Ingredients and MealPlan, along with test cases () (estimated time: 10 hours)
+- Madison: Implement database classes for Ingredients and MealPlan, along with test cases ([US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1), [US 01.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/3), [US 01.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/4), [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) (estimated time: 10 hours)
 - Tommy: Finalize UML for all (all userstories) (estimated time: 10 hours)
 
 ## Sprint Retrospective
