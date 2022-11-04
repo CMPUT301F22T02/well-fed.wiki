@@ -51,10 +51,17 @@
 | Responsibilities                                                                                                                                       | Collaborators               |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
 | Connects with the Firebase Firestore database                                                                                                          | Ingredient |
-| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | |
+| Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | IngredientDBConnector |
 | Update the values of an ingredient in the Firebase Firestore database                                                                                  |                             |
 | Read the values of an ingredient in the Firebase Firestore database                                                                                    |                             |
 | Delete an ingredient in the Firebase Firestore database                                                                                                |                             |
+
+### IngredientDBConnector
+
+| Responsibilities                                           | Collaborators    |
+| ---------------------------------------------------------- | ---------------- |
+| Connects to the Firebase Firestore database                | IngredientDB        |
+
 
 ### Ingredient
 
@@ -110,9 +117,15 @@
 | ---------------------------------------------------------- | ---------------- |
 | Connects to the Firebase Firestore database                | Recipe           |
 | Adds a recipe to the Firebase Firestore database.          | RecipeController |
-| Edit/Delete the recipe in the Firebase Firestore database. |                  |
+| Edit/Delete the recipe in the Firebase Firestore database. | RecipeDBConnector        |
 | Get recipe data from the Firebase Firestore database.      |                  |
 | Get the sorted data from the Firebase Firestore database.  |                  |
+
+### RecipeDBConnector
+
+| Responsibilities                                           | Collaborators    |
+| ---------------------------------------------------------- | ---------------- |
+| Connects to the Firebase Firestore database                | RecipeDB         |
 
 ### Recipe
 
@@ -164,9 +177,15 @@
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Connects with the Firebase Firestore database                                                     | MealPlan                    |
-| Stores a new MealPlan in the Firebase Firestore database                                          |                             |                             | Executes queries on Firebase database and returns result                                          |                             |
+| Stores a new MealPlan in the Firebase Firestore database                                          | MealPlanDBConnector         |                             | Executes queries on Firebase database and returns result                                          |                             |
 | Updates MealPlans stored in Firebase Firestore database                                           |                             |
 | Deletes a MealPlan from the Firebase Firestore database                                           |                             |
+
+### MealPlanDBConnector
+
+| Responsibilities                                           | Collaborators    |
+| ---------------------------------------------------------- | ---------------- |
+| Connects to the Firebase Firestore database                | MealPlanDB         |
 
 ### MealPlan
 | Responsibilities                                                                                  | Collaborators               |
@@ -203,9 +222,15 @@
 | Responsibilities                                          | Collaborators |
 | --------------------------------------------------------- | ------------- |
 | Connects with the Firebase Firestore database             |  Ingredient   |
-| Stores Ingredient objects in Firebase Firestore database  |               |
+| Stores Ingredient objects in Firebase Firestore database  |  ShoppingCartDBConnector   |
 | Updates Ingredient objects in Firebase Firestore database |               |
 | Deletes Ingredient objects in Firebase Firestore database |               |
+
+### ShoppingCartDBConnector
+
+| Responsibilities                                           | Collaborators    |
+| ---------------------------------------------------------- | ---------------- |
+| Connects to the Firebase Firestore database                | ShoppingCartDB         |
 
 ### ShoppingCart
 
