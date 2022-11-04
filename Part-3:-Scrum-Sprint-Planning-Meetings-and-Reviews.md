@@ -8,7 +8,7 @@
 - Manpreet: Design UI for Recipes, to view the list of Recipes ([US 02.07.01](https://github.com/CMPUT301F22T02/well-fed/issues/13)) (estimated time: 3 hours)
 - Steven: Create UI for MealPlan, to view the list of items in the MealPlan ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) (estimated time: 3 hours)
 - Madison: Design schema for DB ([US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1), [US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7), [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15), [US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)) (estimated time: 2 hours)
-- Tommy: () Prototype design in UML for all user stories (all US, especially entity ones in Madison's part) (estimated time: 3 hours)
+- Tommy: Prototype design in UML for all user stories (all US, especially entity ones in Madison's part above) (estimated time: 3 hours)
 
 ## Sprint Retrospective
 ### What went well?
