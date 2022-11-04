@@ -52,7 +52,7 @@ Our system has a bottom app bar, which allows us to navigate between different s
 - Some of the views of the lists were not fully complete.
 
 ### Current system state
-Our app has the ability to use entity classes, and has tested 
+Our app has tested/usable entity classes, and we can see Meal Plan list UI and Recipe UI.
 # Sprint 3: October 31-November 4
 
 ## Planning Meeting
@@ -66,18 +66,17 @@ Our app has the ability to use entity classes, and has tested
 
 ## Sprint Retrospective
 ### What went well?
-- We were able to create a working MealPlan page
-- 
+- We were able to create a working MealPlan page, with most functionality
+- We were able to 
 ### What could be improved?
 - Database classes block main thread, so there is an issue with integrating database with the UI, even though it passes test cases.
 - Since many classes were in development, UML creation had to wait until our design was finalized.
-
+- Many members were under pressure in this very last sprint.
 
 ## Sprint Review
 ### Work completed
--
-### Work not completed
-- There were some tests left out by the halfway checkpoint (especially intent tests). We could not complete these due to the database issue.
 - 
+### Work not completed
+- There were some tests left out by the halfway checkpoint.
 ### Current system state
 - Our system supports adding MealPlans, deleting MealPlans, adding Ingredients, viewing Ingredients, viewing ShoppingCart, 
