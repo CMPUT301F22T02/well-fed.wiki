@@ -50,9 +50,8 @@
 
 | Responsibilities                                                                                                                                       | Collaborators               |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| Connects with the Firebase Firestore database                                                                                                          | Ingredient |
 | Create a new ingredient with a brief description, best before date, location, amount, unit, and ingredient category in the Firebase Firestore database | IngredientDBConnector |
-| Update the values of an ingredient in the Firebase Firestore database                                                                                  |                             |
+| Update the values of an ingredient in the Firebase Firestore database                                                                                  | Ingredient |
 | Read the values of an ingredient in the Firebase Firestore database                                                                                    |                             |
 | Delete an ingredient in the Firebase Firestore database                                                                                                |                             |
 
@@ -115,10 +114,9 @@
 
 | Responsibilities                                           | Collaborators    |
 | ---------------------------------------------------------- | ---------------- |
-| Connects to the Firebase Firestore database                | Recipe           |
 | Adds a recipe to the Firebase Firestore database.          | RecipeController |
-| Edit/Delete the recipe in the Firebase Firestore database. | RecipeDBConnector        |
-| Get recipe data from the Firebase Firestore database.      |                  |
+| Edit/Delete the recipe in the Firebase Firestore database. | RecipeDBConnector   |
+| Get recipe data from the Firebase Firestore database.      | Recipe           |
 | Get the sorted data from the Firebase Firestore database.  |                  |
 
 ### RecipeDBConnector
@@ -176,8 +174,7 @@
 ### MealPlanDB
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
-| Connects with the Firebase Firestore database                                                     | MealPlan                    |
-| Stores a new MealPlan in the Firebase Firestore database                                          | MealPlanDBConnector         |                             | Executes queries on Firebase database and returns result                                          |                             |
+| Stores a new MealPlan in the Firebase Firestore database                                          | MealPlanDBConnector         |                             | Executes queries on Firebase database and returns result                                          | MealPlan        |
 | Updates MealPlans stored in Firebase Firestore database                                           |                             |
 | Deletes a MealPlan from the Firebase Firestore database                                           |                             |
 
@@ -221,9 +218,8 @@
 
 | Responsibilities                                          | Collaborators |
 | --------------------------------------------------------- | ------------- |
-| Connects with the Firebase Firestore database             |  Ingredient   |
 | Stores Ingredient objects in Firebase Firestore database  |  ShoppingCartDBConnector   |
-| Updates Ingredient objects in Firebase Firestore database |               |
+| Updates Ingredient objects in Firebase Firestore database |  Ingredient   |
 | Deletes Ingredient objects in Firebase Firestore database |               |
 
 ### ShoppingCartDBConnector
