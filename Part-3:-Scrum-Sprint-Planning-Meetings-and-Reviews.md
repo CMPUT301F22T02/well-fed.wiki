@@ -21,7 +21,7 @@
 - We were able to finish the bottom app bar, and swipe between different areas of the app.
 - The DB schema was set up.
 - Draft UML was created, to be continuously developed.
-- We set up continuous integration for building our app.
+- We set up continuous integration for building our app, and checking whether the build fails.
 ### Work not completed
 - Some of the UI designs were not completed at this point.
 ### Current system state
@@ -40,34 +40,37 @@ Our system has a bottom app bar, which allows us to navigate between different s
 
 ## Sprint Retrospective
 ### What went well?
--
+- We were able to closely align our UI at this point with the storyboard, so our implemented UI design looked great. Also, entity and database classes were thoroughly tested before PRs were made.
 ### What could be improved?
--
+- We could 
 
 ## Sprint Review
 ### Work completed
--
+- Some of the UIs to display the lists were completed
+- Entity classes with tests and documentation were added
 ### Work not completed
 - Some of the views of the lists were not fully complete.
 
 ### Current system state
-
+Our app has the ability to use entity classes, and has tested 
 # Sprint 3: October 31-November 4
 
 ## Planning Meeting
 ### User Stories Planned and Assigned (with estimated time cost)
 - Weiguo: Work on adding swipe delete, swipe editing, displaying ingredient details.
-- AP: Work on adding data to ingredients, deleting data from ingredients, viewing data in ingredients (estimated time: 3 hours)
-- Manpreet: Complete UI for Recipes, to view the list of Recipes (estimated time: 3 hours)
-- Steven: Complete UI for MealPlan, to view the list of items in the MealPlan. 
-- Madison: Implement and finalize database classes for Ingredients and MealPlan, along with test cases (estimated time: 5 hours)
+- AP: Work on adding, deleting, editing, viewing Ingredients (estimated time: 3 hours)
+- Manpreet: Work on viewing individual Recipes and  (estimated time: 3 hours)
+- Steven: Work on displaying MealPlans, adding, editing, and deleting them 
+- Madison: Implement database classes for Ingredients and MealPlan, along with test cases (estimated time: 5 hours)
 - Tommy: Finalize UML for all  (estimated time: 5 hours)
 
 ## Sprint Retrospective
 ### What went well?
--
+- We were able to create a working MealPlan page
+- 
 ### What could be improved?
-- Database classes block main thread, so there is an issue with integrating database with other 
+- Database classes block main thread, so there is an issue with integrating database with the UI, even though it passes test cases.
+- Since many classes were in development, UML creation had to wait until our design was finalized
 
 ## Sprint Review
 ### Work completed
