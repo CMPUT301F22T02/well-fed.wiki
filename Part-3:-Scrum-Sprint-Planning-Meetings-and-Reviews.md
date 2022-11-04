@@ -70,12 +70,14 @@ Our app has the ability to use entity classes, and has tested
 - 
 ### What could be improved?
 - Database classes block main thread, so there is an issue with integrating database with the UI, even though it passes test cases.
-- Since many classes were in development, UML creation had to wait until our design was finalized
+- Since many classes were in development, UML creation had to wait until our design was finalized.
+
 
 ## Sprint Review
 ### Work completed
 -
 ### Work not completed
-- There were some tests left out by the halfway checkpoint.
-### Current system state
+- There were some tests left out by the halfway checkpoint (especially intent tests). We could not complete these due to the database issue.
 - 
+### Current system state
+- Our system supports adding MealPlans, deleting MealPlans, adding Ingredients, viewing Ingredients, viewing ShoppingCart, 
