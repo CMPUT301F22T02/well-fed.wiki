@@ -35,7 +35,7 @@ Our system has a bottom app bar, which allows us to navigate between different s
 - AP: Implement UI for  Ingredients, to view the list of items in Ingredients ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) (estimated time: 3 hours)
 - Manpreet: Complete UI for Recipes, to view the list of Recipes ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) (estimated time: 3 hours)
 - Steven: Complete UI for MealPlan, to view the list of items in the MealPlan. ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) 
-- Madison: Implement entity classes for all user stories. ([US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1), [US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7), [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15), [US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)), ([US 02.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/9))(estimated time: 3 hours)
+- Madison: Implement entity classes for all user stories. ([US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1), [US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7), [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15), [US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)), [US 02.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/9))(estimated time: 3 hours)
 - Tommy: Implement database classes for Recipes, along with test cases ([US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7), [US 02.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/11), [US 02.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/12))(estimated time: 5 hours)
 
 ## Sprint Retrospective
