@@ -14,7 +14,7 @@
 ### What went well?
 - We were able to design UI to an excellent degree, and create a slick bottom app bar that allows us to switch between showing different parts of the app easily.
 ### What could be improved?
-- Assignment of user stories could be improved. Our sprint meetings can also involve a more clear definition of which user stories are to be worked on.
+- Assignment of user stories can be improved. Our sprint meetings can also involve a more clear definition of which user stories are to be worked on.
 
 ## Sprint Review
 ### Work completed
