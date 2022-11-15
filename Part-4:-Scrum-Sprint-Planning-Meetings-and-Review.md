@@ -31,7 +31,7 @@ Our app has nearly finalized Ingredients and Recipe sections, with connection to
 
 ## Planning Meeting
 ### User Stories Planned and Assigned
-- Weiguo: Work on finishing Shopping Cart UI, with showing Ingredient information, and checking off picked up items ([US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18))
+- Weiguo: 
 - Akshat: 
 - Manpreet: 
 - Steven: 
