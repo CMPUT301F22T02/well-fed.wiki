@@ -20,7 +20,6 @@
 - Sorting, completion of details 
 ### Work not completed
 - Shopping cart and MealPlan still need to be connected to the DB
-- 
 ### Current system state
 Our app has nearly finalized Ingredients and Recipe sections, with connection to the DB. MealPlan and ShoppingCart sections have finalized UI. Intent tests are nearly fully done for Ingredients, and underway for Recipe, MealPlan, and ShoppingCart - just waiting on the final touches before intent testing begins.
 
