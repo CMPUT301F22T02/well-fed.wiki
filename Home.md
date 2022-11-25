@@ -42,3 +42,4 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
      * [Kanban board - tracks user stories in progress](https://github.com/orgs/CMPUT301F22T02/projects/2)
      * [Storyboard - diagram app layout]()
      * [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Scrum-Sprint-Planning-Meetings-and-Review) (Note - this is separate from our Meeting Minutes. We decided to keep Meeting Minutes as a place for keeping attendance and takeaways, and our Sprint Planning Meeting page for our actual sprint plans.)
+     * [UML diagram]()
