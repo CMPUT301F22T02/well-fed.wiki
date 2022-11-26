@@ -11,10 +11,10 @@ Please note: Many of the back buttons after edits are made have a "Changes that 
 
 
 ## Storyboard: Recipe
-![StoryboardRecipeFigma](https://user-images.githubusercontent.com/18170455/195947934-a568a2f2-3ab3-4002-be0e-62e6a1a9de84.png)
+![Storyboard-Recipe-Compressed drawio](https://user-images.githubusercontent.com/90803938/204111603-29952be6-6f4c-40e3-9ae5-18e3e9bdca6d.png)
 
 ## Storyboard: Meal Plan
-![MealPlannerFigma](https://user-images.githubusercontent.com/71156802/195945742-3a4b7cbd-de97-48b2-bc3f-e69c7e681470.png)
+![Storyboard-MealPlan drawio](https://user-images.githubusercontent.com/90803938/204111607-dc76546a-8055-4a6c-8609-190c295bc8f9.png)
 
 ## Storyboard: Shopping List
 ![ShoppingCartFigma](https://user-images.githubusercontent.com/71156802/195945767-46606420-e16f-4396-b275-2d0db12d4ee9.png)
