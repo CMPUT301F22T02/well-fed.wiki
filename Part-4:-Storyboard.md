@@ -5,7 +5,8 @@
 
 ## Storyboard: Ingredient
 ![Storyboard-Ingredient drawio](https://user-images.githubusercontent.com/90803938/204077757-63ebad15-9d30-4221-8684-a8d3188c77b9.png)
-![StoryboardIngredientFigma2](https://user-images.githubusercontent.com/18170455/195941522-1224ce09-4ed5-4993-932c-d25b3b892dad.png)
+![Storyboard-Ingredient-Add drawio](https://user-images.githubusercontent.com/90803938/204078543-318e3aba-70c7-4909-a6e2-702dc976933c.png)
+
 
 ## Storyboard: Recipe
 ![StoryboardRecipeFigma](https://user-images.githubusercontent.com/18170455/195947934-a568a2f2-3ab3-4002-be0e-62e6a1a9de84.png)
