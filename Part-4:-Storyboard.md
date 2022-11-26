@@ -1,5 +1,7 @@
 # Part 4: Storyboard
 
+Please note: Many of the back buttons after edits are made have a "Changes that you have made have not been saved" warning, but we decided to only display them for the first few to avoid cluttering up the board.
+
 ## Storyboard: Bottom App Bar Navigation
 ![Storyboard-Navigation drawio](https://user-images.githubusercontent.com/90803938/204073988-c49e8689-6a98-49f4-a940-f0dd57b2225d.png)
 
