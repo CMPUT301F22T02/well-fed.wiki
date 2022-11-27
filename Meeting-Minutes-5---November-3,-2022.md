@@ -7,6 +7,10 @@
 - [x] Tommy
 - [x] Weiguo
 
+## Planned work
+You can see the assigned work for each team member here, on the sprint planning page. 
+- [Work assigned and sprint details for the week of October 31-November 4](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews#sprint-3-october-31-november-4)
+
 ## Takeaways
 - We should build javadoc and put into repo, and put it in our code structure, just push it.
   - I think we should find a Github action to automate it
