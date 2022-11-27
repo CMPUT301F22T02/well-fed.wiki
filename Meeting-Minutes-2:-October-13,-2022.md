@@ -7,6 +7,10 @@
 - [x] Tommy
 - [x] Weiguo
 
+## Planned work
+You can see the assigned work for each team member here, on the sprint planning page. 
+- [Work assigned and sprint details for the week of October 15-22](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews#sprint-1-october-15-22)
+
 ## Takeaways
 - Use Javadocs to document our code - creates a HTML version of our documentation
 - Use JUnit Version 5 to create test cases for our code
