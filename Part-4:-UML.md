@@ -13,7 +13,8 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ![adapter](https://user-images.githubusercontent.com/93985396/204392909-8f0cf9dc-7d89-445d-b243-90bcc483ff47.png)
 
 ## DBAdapter UML class diagram
-![dbadapter](https://user-images.githubusercontent.com/93985396/204393045-6e8f5d69-37b9-4075-917b-a1b9a28fcb52.png)
+![Well_Fed_UML drawio_10](https://user-images.githubusercontent.com/90803938/204398146-cc35bf08-645b-4e61-81a9-df27ebecd37f.png)
+
 
 ## UnitConverter UML class diagram
 ![unitconverter](https://user-images.githubusercontent.com/90803938/204397632-0e9f14cf-9a57-4f45-aeec-6039c864acfb.png)
