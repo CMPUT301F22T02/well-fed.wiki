@@ -3,7 +3,8 @@
 We have decided to split up our UML into reasonable pieces to improve readability of our UML.
 
 ## Activity UML class diagram
-![activity](https://user-images.githubusercontent.com/93985396/204392640-169bc621-16ca-4128-bada-a223cb7aadb4.png)
+![activity](https://user-images.githubusercontent.com/90803938/204397728-1b1dcf39-b4d0-4e4f-aad3-3f7a5478672e.png)
+
 
 ## Common UI Components UML class diagram
 ![Well Fed UML drawio](https://user-images.githubusercontent.com/90803938/204372494-33d8720a-55ac-4f8d-898f-63a46100955e.png)
