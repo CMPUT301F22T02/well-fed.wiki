@@ -15,7 +15,8 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ![dbadapter](https://user-images.githubusercontent.com/93985396/204393045-6e8f5d69-37b9-4075-917b-a1b9a28fcb52.png)
 
 ## UnitConverter UML class diagram
-![unit converter](https://user-images.githubusercontent.com/93985396/204393097-70c56245-6317-4c18-a522-6e93a462ee8e.png)
+![unitconverter](https://user-images.githubusercontent.com/90803938/204397632-0e9f14cf-9a57-4f45-aeec-6039c864acfb.png)
+
 
 ## Ingredient Hierarchy UML class diagram
 ![ingredient hirarcyh](https://user-images.githubusercontent.com/90803938/204397568-5ef7ed5f-2174-4cf7-a6ac-6615aa89761a.png)
