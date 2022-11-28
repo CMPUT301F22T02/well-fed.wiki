@@ -17,7 +17,7 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ## UnitConverter UML class diagram
 ![unit converter](https://user-images.githubusercontent.com/93985396/204393097-70c56245-6317-4c18-a522-6e93a462ee8e.png)
 
-## Ingredient UML class diagram
+## Ingredient Storage UML class diagram
 
 ## Recipe UML class diagram
 ![recipe](https://user-images.githubusercontent.com/93985396/204393401-359a23d9-d033-47a9-b03e-8b8d7841a7dc.png)
