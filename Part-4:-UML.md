@@ -18,7 +18,8 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ![unit converter](https://user-images.githubusercontent.com/93985396/204393097-70c56245-6317-4c18-a522-6e93a462ee8e.png)
 
 ## Ingredient Hierarchy UML class diagram
-![ingredient hirarcyh](https://user-images.githubusercontent.com/90803938/204397358-c3099c70-a9ce-4729-bd6f-c969f2357f57.png)
+![ingredient hirarcyh](https://user-images.githubusercontent.com/90803938/204397568-5ef7ed5f-2174-4cf7-a6ac-6615aa89761a.png)
+
 
 
 ## Ingredient Storage UML class diagram
@@ -34,6 +35,7 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 
 
 ## ShoppingCart UML class diagram
-![shoppingcart](https://user-images.githubusercontent.com/90803938/204397403-7d14d10f-4e44-4265-854f-cfba0421e0b0.png)
+![shoppingcart](https://user-images.githubusercontent.com/90803938/204397552-a580ab51-bc6a-4aa2-b2d6-a355c535c7c4.png)
+
 
 
