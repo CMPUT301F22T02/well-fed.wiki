@@ -40,7 +40,7 @@ We are aiming to make a meal-planning app, with recipe, ingredient storage, and 
      * [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews) (Note - this is separate from our Meeting Minutes. We decided to keep Meeting Minutes as a place for keeping attendance and takeaways, and our Sprint Planning Meeting page for our actual sprint plans.)
      * [UML diagram](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-3:-UML)
 * Part 4: 
-     * [Product Backlog - lists all user stories]()
+     * [Product Backlog - lists all user stories](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Product-Backlog)
      * [Addressing Feedback](https://github.com/CMPUT301F22T02/well-fed/issues?q=label%3A%22part+3+addressing+feedback%22+)
      * [Kanban board - tracks user stories in progress](https://github.com/orgs/CMPUT301F22T02/projects/2)
      * [Storyboard - diagram app layout](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Storyboard)
