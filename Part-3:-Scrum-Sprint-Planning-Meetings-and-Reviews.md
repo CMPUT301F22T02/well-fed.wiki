@@ -115,3 +115,34 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 - Basic idea of the DB connection noted
 - StorageIngredient linked to add/delete/viewing functions
 
+# Spring 5: November 13-November 19
+## Planning Meeting
+### User stories planned and assigned (with estimated cost)
+- Weiguo: Worked on creating the MealPlanDB (20 hours)
+- Akshat: Worked on MealPlanDB tests, ShoppingCartDB and Javadocs (15 hours)
+- Steven: Worked on integrating MealPlanDB to the UI (20 hours)
+- Manpreet: Worked on RecipeUI and RecipeDB and integrating it's features (25 hours)
+- Madison: Worked on intrumental tests, Javadocs and database tests. (20 hours)
+- Tommy: Worked on unit tests and database tests (15 hours)
+
+## Sprint Retrospective 
+### What went well?
+- We were able to focus our attention to linking the database to the application since the UI was nearly ready
+### What could be improved? 
+- Time management of the tasks
+- Distributing tasks more efficiently 
+
+## Spring Review 
+### Work completed
+- MealPlanDB ready
+- MealPlanDB linked to UI
+- ShoppingCart tests and DB ready
+
+### Work not completed
+- Javadocs left out of MealPlanDB and ShoppingCartDB classes
+- Database connection not optimized (some tasks took very long)
+
+### Current system state
+- Working MealPlan connected to the database 
+- ShoppingCartDB working (with respect to the tests)
+
