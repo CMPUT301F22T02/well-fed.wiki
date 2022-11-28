@@ -82,3 +82,36 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 ### Current system state
 - See all issues with the half-way-checkpoint-completed tag for details on all completed user stories. Our app also has database connection in some key areas.
 - Our system has complete Javadocs for all entity classes.
+
+# Spring 4: November 6-November 12
+## Planning Meeting 
+### User stories planned and assigned (with estimated cost)
+- Weiguo: Worked on Shopping Cart UI and Shopping Cart UI pruning (5 hours)
+- Akshat: Worked on StorageIngredientDB and StorageIngredient (10 hours)
+- Manpreet: Worked on Recipe and RecipeDB (15 hours)
+- Steven : Worked on StorageIngredientDB and StorageIngredient (10 hours)
+- Madison: Worked on instrumental tests and database tests (15 hours)
+- Tommy: Worked on unit tests and database tests (10 hours)
+
+## Sprint Retrospective 
+### What went well?
+- We were able to focus our attention to the database and successfully link StorageIngredientUI to the database using controllers 
+### What could be improved?
+- Race conditions and optimizing the database 
+- Members did less work as it was the reading week (They deserved it)
+
+## Sprint Review
+### Work completed
+- StorageIngredient linked to DB
+- ShoppingCart UI complete
+- Recipe linked to the database
+
+### Work not completed
+- Javadocs left out of many newly created classes and functions 
+- Database connection buggy and slow 
+- Swipe to edit/delete to be replaced for shopping cart 
+
+### Current system state
+- Basic idea of the DB connection noted
+- StorageIngredient linked to add/delete/viewing functions
+
