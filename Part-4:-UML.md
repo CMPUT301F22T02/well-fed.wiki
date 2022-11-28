@@ -17,6 +17,10 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ## UnitConverter UML class diagram
 ![unit converter](https://user-images.githubusercontent.com/93985396/204393097-70c56245-6317-4c18-a522-6e93a462ee8e.png)
 
+## Ingredient Hierarchy UML class diagram
+![ingredient hirarcyh](https://user-images.githubusercontent.com/90803938/204397358-c3099c70-a9ce-4729-bd6f-c969f2357f57.png)
+
+
 ## Ingredient Storage UML class diagram
 ![Well_Fed_UML_1](https://user-images.githubusercontent.com/90803938/204396487-2d9d07f2-5eb4-4700-9f00-ae8e9ca50e61.png)
 
@@ -30,4 +34,6 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 
 
 ## ShoppingCart UML class diagram
-![shopping cart](https://user-images.githubusercontent.com/93985396/204393416-df3cc892-c1f4-4347-8db4-c6db36366b06.png)
+![shoppingcart](https://user-images.githubusercontent.com/90803938/204397403-7d14d10f-4e44-4265-854f-cfba0421e0b0.png)
+
+
