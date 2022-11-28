@@ -65,10 +65,10 @@
 # Sprint 6: November 20-November 26
 ## Planning Meeting 
 ### User stories planned and assigned (with estimated costs)
-- Weiguo: Worked on adding more features to the MealPlanDB (10 hours)
+- Weiguo: Worked on adding more features to the MealPlanDB (10 hours) ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) ([US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16))
 - Akshat: Worked on filling up missing Javadocs, testing and fixing bugs in the code (10 hours)
-- Steven: Worked on fixing implementing unit conversion system for Ingredients (15 hours)
-- Manpreet: Worked on implementing the unit conversion system in Recipes and MealPlan and optimizing the code (20 hours)
+- Steven: Worked on fixing implementing unit conversion system for Ingredients (15 hours) 
+- Manpreet: Worked on implementing the unit conversion system in ShoppingCart and optimizing the code (20 hours) ([US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)) ([US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18)) ([US 04.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/19)) ([US 04.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/20)) ([US 04.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/21))
 - Madison: Worked on instrumental tests, Javadocs and database tests (10 hours) 
 - Tommy: Worked on UML, instrumental tests and database tests
 
