@@ -9,8 +9,8 @@
 
 ## Planned work
 You can see the assigned work for each team member here, on the sprint planning page. 
-- [Work assigned and sprint details for the week of November 7-11](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Scrum-Sprint-Planning-Meetings-and-Review#sprint-1-november-7-11)
-- [Work assigned and sprint details for the week of November 14-18](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Scrum-Sprint-Planning-Meetings-and-Review#sprint-5-november-13-november-19)
+- [Work assigned and sprint details for the week of November 6-12](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Scrum-Sprint-Planning-Meetings-and-Review#sprint-4-november-6-november-12)
+- [Work assigned and sprint details for the week of November 13-19](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-4:-Scrum-Sprint-Planning-Meetings-and-Review#sprint-5-november-13-november-19)
 
 ## Takeaways
 - Divide the UML into three pages, 4 classes per horizontal line, and do not put more than 4 classes vertically on UML
