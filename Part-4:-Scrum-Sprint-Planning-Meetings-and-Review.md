@@ -70,7 +70,7 @@
 - Steven: Worked on fixing implementing unit conversion system for Ingredients (15 hours) 
 - Manpreet: Worked on implementing the unit conversion system in ShoppingCart and optimizing the code (20 hours) ([US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)) ([US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18)) ([US 04.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/19)) ([US 04.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/20)) ([US 04.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/21))
 - Madison: Worked on instrumental tests, Javadocs and database tests (10 hours) 
-- Tommy: Worked on UML, instrumental tests and database tests
+- Tommy: Worked on UML, instrumental tests and database tests (20 hours)
 
 ## Sprint Retrospective
 ### What went well?
