@@ -34,10 +34,10 @@
 # Sprint 5: November 13-November 19
 ## Planning Meeting
 ### User stories planned and assigned (with estimated cost)
-- Weiguo: Worked on creating the MealPlanDB (20 hours)
-- Akshat: Worked on MealPlanDB tests, ShoppingCartDB and Javadocs (15 hours)
-- Steven: Worked on integrating MealPlanDB to the UI (20 hours)
-- Manpreet: Worked on RecipeUI and RecipeDB and integrating it's features (25 hours)
+- Weiguo: Worked on creating the MealPlanDB (20 hours) ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) ([US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16))
+- Akshat: Worked on MealPlanDB tests, ShoppingCartDB and Javadocs (15 hours) ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) ([US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16)) ([US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)) ([US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18)) ([US 04.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/19)) ([US 04.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/20)) ([US 04.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/21))
+- Steven: Worked on integrating MealPlanDB to the UI (20 hours) ([US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)) ([US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16))
+- Manpreet: Worked on RecipeUI and RecipeDB and integrating it's features (25 hours) ([US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7)) ([US 02.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/8)) ([US 02.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/9)) ([US 02.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/10)) ([US 02.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/11)) ([US 02.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/12)) ([US 02.07.01](https://github.com/CMPUT301F22T02/well-fed/issues/13)) ([US 02.08.01](https://github.com/CMPUT301F22T02/well-fed/issues/14))
 - Madison: Worked on intrumental tests, Javadocs and database tests. (20 hours)
 - Tommy: Worked on unit tests and database tests (15 hours)
 
