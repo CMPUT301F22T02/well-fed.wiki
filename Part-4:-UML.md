@@ -18,9 +18,12 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 ![unit converter](https://user-images.githubusercontent.com/93985396/204393097-70c56245-6317-4c18-a522-6e93a462ee8e.png)
 
 ## Ingredient Storage UML class diagram
+![Well_Fed_UML_1](https://user-images.githubusercontent.com/90803938/204396487-2d9d07f2-5eb4-4700-9f00-ae8e9ca50e61.png)
+
 
 ## Recipe UML class diagram
-![recipe](https://user-images.githubusercontent.com/93985396/204393401-359a23d9-d033-47a9-b03e-8b8d7841a7dc.png)
+![recipe](https://user-images.githubusercontent.com/90803938/204396766-4e69e1db-e4a1-42d3-aeeb-32221efce590.png)
+
 
 ## MealPlan UML class diagram
 ![mealplan](https://user-images.githubusercontent.com/93985396/204394123-fc9fce14-524b-47e4-bb95-8a667ced2881.png)
