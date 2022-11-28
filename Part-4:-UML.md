@@ -1,6 +1,10 @@
 # Project Part 4: UML
 
 We decided to split our project up into reasonable chunks to view as UML.
+![acitvity](https://user-images.githubusercontent.com/93985396/204392640-169bc621-16ca-4128-bada-a223cb7aadb4.png)
+
+
+
 
 ## Common UI Components UML class diagram
 
