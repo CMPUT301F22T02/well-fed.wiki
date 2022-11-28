@@ -9,7 +9,7 @@ Please note: This version of the backlog is more of a retrospective, on how the 
 To see all completed user stories by this checkpoint, [look here](https://github.com/CMPUT301F22T02/well-fed/issues?q=is%3Aissue+is%3Aclosed+label%3A%22final+checkpoint+completed%22)
 
 
-
+## User Story Ranking
 | User Story Code | User Story Description                                                                                                                                           | Risk level | Story Points | Completed?|
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------ |-------|
 | US 03.01.01     | As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage. | high       | 7            | :heavy_check_mark: |
@@ -34,83 +34,126 @@ To see all completed user stories by this checkpoint, [look here](https://github
 | US 02.07.01     | As a meal planner, I want to see a list of my recipes.                                                                                                           | low        | 1            | :heavy_check_mark: |
 | US 04.04.01     | As a meal planner, I want to note that I have picked up an ingredient on the shopping list.                                                                      | low        | 1            | :heavy_check_mark: |
 
+
+## Issues made for user stories
 [US 01.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/1)
-![image](https://user-images.githubusercontent.com/84103219/195940910-50f9e36d-8668-48fd-9c31-1773d820759f.png)
+
+<img width="1040" alt="Screen Shot 2022-11-27 at 6 20 33 PM" src="https://user-images.githubusercontent.com/90803938/204172197-79389e0f-be77-42b1-ac0e-e8355606bb08.png">
+
 
 [US 01.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/2)
-![image](https://user-images.githubusercontent.com/84103219/195943173-1c73686f-e124-4994-a14e-01aeeae27781.png)
+
+<img width="1043" alt="Screen Shot 2022-11-27 at 6 20 49 PM" src="https://user-images.githubusercontent.com/90803938/204172224-4762b509-b956-473a-8fc6-1bf63a77aa5b.png">
+
+
 
 [US 01.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/3)
-![image](https://user-images.githubusercontent.com/84103219/195942051-b185ac5e-213b-4e15-9727-a53e500f931f.png)
+
+<img width="1047" alt="Screen Shot 2022-11-27 at 6 21 06 PM" src="https://user-images.githubusercontent.com/90803938/204172240-0b8595cc-2590-47b3-b90d-5d02c1386372.png">
+
 
 
 [US 01.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/4)
-![image](https://user-images.githubusercontent.com/84103219/195942101-0e3a817b-46f3-41c9-8b2a-e3756131c3d2.png)
+
+<img width="1042" alt="Screen Shot 2022-11-27 at 6 21 25 PM" src="https://user-images.githubusercontent.com/90803938/204172264-810a4301-3634-46ab-a3ae-e914cae4dbe8.png">
+
 
 
 [US 01.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/5)
-![image](https://user-images.githubusercontent.com/84103219/195942157-d573fe30-94b2-4256-99b6-03938a79940f.png)
+
+<img width="1046" alt="Screen Shot 2022-11-27 at 6 21 41 PM" src="https://user-images.githubusercontent.com/90803938/204172289-82c873e8-f9e6-4da8-9c8a-b328c977a1b5.png">
+
 
 
 [US 01.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/6)
-![image](https://user-images.githubusercontent.com/84103219/195942210-69acc948-4bfe-4fdb-954d-b40b261f0280.png)
+
+<img width="1043" alt="Screen Shot 2022-11-27 at 6 21 56 PM" src="https://user-images.githubusercontent.com/90803938/204172308-794bd064-f433-4e6c-afa5-29e2d3e7dce7.png">
+
 
 
 [US 02.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/7)
-![image](https://user-images.githubusercontent.com/84103219/195942255-592c8db6-02ac-490d-a1b2-2e687d806260.png)
+
+<img width="1044" alt="Screen Shot 2022-11-27 at 6 22 13 PM" src="https://user-images.githubusercontent.com/90803938/204172323-06d6d234-143e-472a-ba0b-7829adc2111d.png">
+
 
 
 [US 02.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/8)
-![image](https://user-images.githubusercontent.com/84103219/195942355-793d28b6-aa99-4627-b917-4f6fd2b2f512.png)
+
+<img width="1044" alt="Screen Shot 2022-11-27 at 6 22 25 PM" src="https://user-images.githubusercontent.com/90803938/204172339-647b0511-1da5-40c8-9f54-c86a5a974975.png">
+
 
 
 [US 02.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/9)
-![image](https://user-images.githubusercontent.com/84103219/195942387-c196c06b-b92e-412f-9651-6a477950a5e2.png)
+
+<img width="1040" alt="Screen Shot 2022-11-27 at 6 22 43 PM" src="https://user-images.githubusercontent.com/90803938/204172363-5c0bdcd6-d4d3-4923-ac5e-fe5c2d4741ad.png">
+
 
 
 [US 02.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/10)
-![image](https://user-images.githubusercontent.com/84103219/195942438-ae3af73b-363b-4bfc-b67f-e15dfa931e32.png)
+
+<img width="1043" alt="Screen Shot 2022-11-27 at 6 22 58 PM" src="https://user-images.githubusercontent.com/90803938/204172386-6c3e099e-d37f-4f27-b9c8-af237ae7373e.png">
+
 
 
 [US 02.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/11)
-![image](https://user-images.githubusercontent.com/84103219/195942484-f380b18f-90b4-4a23-b1eb-2379e313a622.png)
+
+<img width="1042" alt="Screen Shot 2022-11-27 at 6 23 14 PM" src="https://user-images.githubusercontent.com/90803938/204172405-011f400f-394f-4fbc-b642-be73151d6ef6.png">
+
 
 
 [US 02.06.01](https://github.com/CMPUT301F22T02/well-fed/issues/12)
-![image](https://user-images.githubusercontent.com/84103219/195942532-99037de0-d664-4d0b-a128-e8f61fa927d5.png)
+
+<img width="1044" alt="Screen Shot 2022-11-27 at 6 23 28 PM" src="https://user-images.githubusercontent.com/90803938/204172435-66e95a83-c93d-4850-9598-81f79d47cc02.png">
+
 
 
 [US 02.07.01](https://github.com/CMPUT301F22T02/well-fed/issues/13)
-![image](https://user-images.githubusercontent.com/84103219/195942579-f04cbfe9-746f-48ec-a193-0c1448f86224.png)
+
+<img width="1045" alt="Screen Shot 2022-11-27 at 6 23 42 PM" src="https://user-images.githubusercontent.com/90803938/204172464-34e66b56-cbf1-4848-a76f-d5f1c259a904.png">
+
 
 
 [US 02.08.01](https://github.com/CMPUT301F22T02/well-fed/issues/14)
-![image](https://user-images.githubusercontent.com/84103219/195942631-85212894-5dd9-4e7f-996c-0c39afbe768f.png)
+
+<img width="1045" alt="Screen Shot 2022-11-27 at 6 23 53 PM" src="https://user-images.githubusercontent.com/90803938/204172486-21482b5a-812e-46a1-8700-c007f4633dd9.png">
+
 
 
 [US 03.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/15)
-![image](https://user-images.githubusercontent.com/84103219/195942730-8c30eb1f-f621-4b34-bc1b-5d8845a2dbc2.png)
+
+<img width="912" alt="Screen Shot 2022-11-27 at 6 24 16 PM" src="https://user-images.githubusercontent.com/90803938/204172519-04aab463-b87f-4656-a42c-909b2b0ba9b2.png">
+
 
 
 [US 03.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/16)
-![image](https://user-images.githubusercontent.com/84103219/195942758-daedfb11-b3a5-49df-8732-03306212673c.png)
+
+<img width="1037" alt="Screen Shot 2022-11-27 at 6 24 39 PM" src="https://user-images.githubusercontent.com/90803938/204172557-86011f54-f52e-4912-bbc4-11bce698e3c9.png">
 
 
 [US 04.01.01](https://github.com/CMPUT301F22T02/well-fed/issues/17)
-![image](https://user-images.githubusercontent.com/84103219/195942851-c3fd9ef6-f105-4332-a0d4-dd7cef075124.png)
+
+<img width="1038" alt="Screen Shot 2022-11-27 at 6 24 53 PM" src="https://user-images.githubusercontent.com/90803938/204172578-aae019d3-8fba-4627-bdd0-3e3ea89c71ba.png">
+
 
 
 [US 04.02.01](https://github.com/CMPUT301F22T02/well-fed/issues/18)
-![image](https://user-images.githubusercontent.com/84103219/195942892-3c3c348b-40f4-4e4f-abd1-d37ccb21e57e.png)
+
+<img width="1045" alt="Screen Shot 2022-11-27 at 6 25 08 PM" src="https://user-images.githubusercontent.com/90803938/204172604-087e20d2-8917-4f19-9a88-d69369d8792e.png">
+
 
 
 [US 04.03.01](https://github.com/CMPUT301F22T02/well-fed/issues/19)
-![image](https://user-images.githubusercontent.com/84103219/195942929-8e042471-b5fd-4fb0-94a9-0aa51fca90d0.png)
+
+<img width="1041" alt="Screen Shot 2022-11-27 at 6 25 27 PM" src="https://user-images.githubusercontent.com/90803938/204172623-2f015dbb-4315-414f-9da8-3cf87681968f.png">
+
 
 
 [US 04.04.01](https://github.com/CMPUT301F22T02/well-fed/issues/20)
-![image](https://user-images.githubusercontent.com/84103219/195942963-d7c512f5-29d6-41b0-a3bc-238383afb306.png)
+
+<img width="1045" alt="Screen Shot 2022-11-27 at 6 25 41 PM" src="https://user-images.githubusercontent.com/90803938/204172642-75032a82-c7a1-451d-a8d7-c0979dc9fbcf.png">
+
 
 
 [US 04.05.01](https://github.com/CMPUT301F22T02/well-fed/issues/21)
-![image](https://user-images.githubusercontent.com/84103219/195943001-1916765d-7932-4780-a330-1b8621c95cd4.png)
+
+<img width="1047" alt="Screen Shot 2022-11-27 at 6 25 54 PM" src="https://user-images.githubusercontent.com/90803938/204172667-ab44ff7d-f11e-4891-9dc0-d05393aad237.png">
