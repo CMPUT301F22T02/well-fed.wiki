@@ -83,7 +83,7 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 - See all issues with the half-way-checkpoint-completed tag for details on all completed user stories. Our app also has database connection in some key areas.
 - Our system has complete Javadocs for all entity classes.
 
-# Spring 4: November 6-November 12
+# Sprint 4: November 6-November 12
 ## Planning Meeting 
 ### User stories planned and assigned (with estimated cost)
 - Weiguo: Worked on Shopping Cart UI and Shopping Cart UI pruning (5 hours)
@@ -115,7 +115,7 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 - Basic idea of the DB connection noted
 - StorageIngredient linked to add/delete/viewing functions
 
-# Spring 5: November 13-November 19
+# Sprint 5: November 13-November 19
 ## Planning Meeting
 ### User stories planned and assigned (with estimated cost)
 - Weiguo: Worked on creating the MealPlanDB (20 hours)
@@ -132,7 +132,7 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 - Time management of the tasks
 - Distributing tasks more efficiently 
 
-## Spring Review 
+## Sprint Review 
 ### Work completed
 - MealPlanDB ready
 - MealPlanDB linked to UI
@@ -145,4 +145,35 @@ Our app has tested/usable entity classes, and we can see Meal Plan list UI and R
 ### Current system state
 - Working MealPlan connected to the database 
 - ShoppingCartDB working (with respect to the tests)
+
+# Sprint 6: November 20-November 26
+## Planning Meeting 
+### User stories planned and assigned (with estimated costs)
+- Weiguo: Worked on adding more features to the MealPlanDB (10 hours)
+- Akshat: Worked on filling up missing Javadocs, testing and fixing bugs in the code (10 hours)
+- Steven: Worked on fixing implementing unit conversion system for Ingredients (15 hours)
+- Manpreet: Worked on implementing the unit conversion system in Recipes and MealPlan and optimizing the code (20 hours)
+- Madison: Worked on instrumental tests, Javadocs and database tests (10 hours) 
+- Tommy: Worked on UML, instrumental tests and database tests
+
+## Sprint Retrospective
+### What went well?
+- Working app with all implemented features passing all the tests with optimized times and functions 
+
+### What could be improved? 
+- If there were to be more time, we would introduce an offline system 
+
+## Sprint Review
+### Work completed
+- All features and user stories implemented and complete
+- Optimized database functions 
+- All tests passing 
+
+### Work not completed
+- UML completion according to the new classes
+- Fixing up the storyboard with reference to our latest build
+- Javadocs missing/incomplete in the new classes
+
+### Current system state
+- Complete app with working DB and beautiful frontend
 
