@@ -26,7 +26,8 @@ We have decided to split up our UML into reasonable pieces to improve readabilit
 
 
 ## MealPlan UML class diagram
-![mealplan](https://user-images.githubusercontent.com/93985396/204394123-fc9fce14-524b-47e4-bb95-8a667ced2881.png)
+![mealplan](https://user-images.githubusercontent.com/90803938/204397023-a49f6291-7f83-4bc2-9147-3a73a20e0cf5.png)
+
 
 ## ShoppingCart UML class diagram
 ![shopping cart](https://user-images.githubusercontent.com/93985396/204393416-df3cc892-c1f4-4347-8db4-c6db36366b06.png)
